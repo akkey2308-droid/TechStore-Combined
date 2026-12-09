@@ -2,7 +2,7 @@
 
 Repo này chứa hai thư mục ngang cấp:
 
-- `DACN123`: ứng dụng desktop Tkinter, dịch vụ nghiệp vụ và báo cáo đồ án.
+- `DACN123`: ứng dụng desktop Tkinter và các dịch vụ nghiệp vụ.
 - `TechStoreWeb`: website Flask, giao diện khách hàng và kiểm thử.
 
 Website dùng lại `DACN123/app` và cùng cơ sở dữ liệu MongoDB. Giữ nguyên cấu trúc hai thư mục khi clone. Xem `README.md` trong từng thư mục để cài đặt và chạy.
