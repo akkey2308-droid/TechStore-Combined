@@ -1,0 +1,548 @@
+[
+  {
+    "sku": "WEB0079",
+    "name": "Asus Zenbook Pro Dual Screen Laptop",
+    "category": "Laptop",
+    "price": 45000000,
+    "cost": 0,
+    "stock": 20,
+    "min_stock": 3,
+    "brand": "Asus",
+    "image_path": [
+      "assets/images/catalog/WEB0079-0.webp",
+      "assets/images/catalog/WEB0079-1.webp"
+    ],
+    "online_enabled": true,
+    "featured": true,
+    "description": "Asus Zenbook Pro Dual Screen Laptop thuộc nhóm laptop. Sản phẩm trong bộ dữ liệu minh họa cho đồ án; giá và tồn kho dùng cho bản demo.",
+    "warranty": "Xác nhận với cửa hàng",
+    "sample_data": true,
+    "data_source": "https://dummyjson.com/products/79",
+    "image_sources": [
+      "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/1.webp",
+      "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/2.webp"
+    ]
+  },
+  {
+    "sku": "WEB0080",
+    "name": "Huawei Matebook X Pro",
+    "category": "Laptop",
+    "price": 35000000,
+    "cost": 0,
+    "stock": 20,
+    "min_stock": 3,
+    "brand": "Huawei",
+    "image_path": [
+      "assets/images/catalog/WEB0080-0.webp",
+      "assets/images/catalog/WEB0080-1.webp"
+    ],
+    "online_enabled": true,
+    "featured": false,
+    "description": "Huawei Matebook X Pro thuộc nhóm laptop. Sản phẩm trong bộ dữ liệu minh họa cho đồ án; giá và tồn kho dùng cho bản demo.",
+    "warranty": "Xác nhận với cửa hàng",
+    "sample_data": true,
+    "data_source": "https://dummyjson.com/products/80",
+    "image_sources": [
+      "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/1.webp",
+      "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/2.webp"
+    ]
+  },
+  {
+    "sku": "WEB0081",
+    "name": "Lenovo Yoga 920",
+    "category": "Laptop",
+    "price": 27500000,
+    "cost": 0,
+    "stock": 20,
+    "min_stock": 3,
+    "brand": "Lenovo",
+    "image_path": [
+      "assets/images/catalog/WEB0081-0.webp",
+      "assets/images/catalog/WEB0081-1.webp"
+    ],
+    "online_enabled": true,
+    "featured": false,
+    "description": "Lenovo Yoga 920 thuộc nhóm laptop. Sản phẩm trong bộ dữ liệu minh họa cho đồ án; giá và tồn kho dùng cho bản demo.",
+    "warranty": "Xác nhận với cửa hàng",
+    "sample_data": true,
+    "data_source": "https://dummyjson.com/products/81",
+    "image_sources": [
+      "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/1.webp",
+      "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/2.webp"
+    ]
+  },
+  {
+    "sku": "WEB0082",
+    "name": "New DELL XPS 13 9300 Laptop",
+    "category": "Laptop",
+    "price": 37500000,
+    "cost": 0,
+    "stock": 20,
+    "min_stock": 3,
+    "brand": "Dell",
+    "image_path": [
+      "assets/images/catalog/WEB0082-0.webp",
+      "assets/images/catalog/WEB0082-1.webp"
+    ],
+    "online_enabled": true,
+    "featured": false,
+    "description": "New DELL XPS 13 9300 Laptop thuộc nhóm laptop. Sản phẩm trong bộ dữ liệu minh họa cho đồ án; giá và tồn kho dùng cho bản demo.",
+    "warranty": "Xác nhận với cửa hàng",
+    "sample_data": true,
+    "data_source": "https://dummyjson.com/products/82",
+    "image_sources": [
+      "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/1.webp",
+      "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/2.webp"
+    ]
+  },
+  {
+    "sku": "WEB0099",
+    "name": "Amazon Echo Plus",
+    "category": "Phụ kiện",
+    "price": 2500000,
+    "cost": 0,
+    "stock": 20,
+    "min_stock": 3,
+    "brand": "Amazon",
+    "image_path": [
+      "assets/images/catalog/WEB0099-0.webp",
+      "assets/images/catalog/WEB0099-1.webp"
+    ],
+    "online_enabled": true,
+    "featured": false,
+    "description": "Amazon Echo Plus thuộc nhóm phụ kiện. Sản phẩm trong bộ dữ liệu minh họa cho đồ án; giá và tồn kho dùng cho bản demo.",
+    "warranty": "Xác nhận với cửa hàng",
+    "sample_data": true,
+    "data_source": "https://dummyjson.com/products/99",
+    "image_sources": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/1.webp",
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/2.webp"
+    ]
+  },
+  {
+    "sku": "WEB0100",
+    "name": "Apple Airpods",
+    "category": "Tai nghe",
+    "price": 3200000,
+    "cost": 0,
+    "stock": 20,
+    "min_stock": 3,
+    "brand": "Apple",
+    "image_path": [
+      "assets/images/catalog/WEB0100-0.webp",
+      "assets/images/catalog/WEB0100-1.webp"
+    ],
+    "online_enabled": true,
+    "featured": false,
+    "description": "Apple Airpods thuộc nhóm tai nghe. Sản phẩm trong bộ dữ liệu minh họa cho đồ án; giá và tồn kho dùng cho bản demo.",
+    "warranty": "Xác nhận với cửa hàng",
+    "sample_data": true,
+    "data_source": "https://dummyjson.com/products/100",
+    "image_sources": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/1.webp",
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/2.webp"
+    ]
+  },
+  {
+    "sku": "WEB0101",
+    "name": "Apple AirPods Max Silver",
+    "category": "Tai nghe",
+    "price": 13700000,
+    "cost": 0,
+    "stock": 20,
+    "min_stock": 3,
+    "brand": "Apple",
+    "image_path": [
+      "assets/images/catalog/WEB0101-0.webp"
+    ],
+    "online_enabled": true,
+    "featured": true,
+    "description": "Apple AirPods Max Silver thuộc nhóm tai nghe. Sản phẩm trong bộ dữ liệu minh họa cho đồ án; giá và tồn kho dùng cho bản demo.",
+    "warranty": "Xác nhận với cửa hàng",
+    "sample_data": true,
+    "data_source": "https://dummyjson.com/products/101",
+    "image_sources": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/1.webp"
+    ]
+  },
+  {
+    "sku": "WEB0103",
+    "name": "Apple HomePod Mini Cosmic Grey",
+    "category": "Phụ kiện",
+    "price": 2500000,
+    "cost": 0,
+    "stock": 20,
+    "min_stock": 3,
+    "brand": "Apple",
+    "image_path": [
+      "assets/images/catalog/WEB0103-0.webp"
+    ],
+    "online_enabled": true,
+    "featured": false,
+    "description": "Apple HomePod Mini Cosmic Grey thuộc nhóm phụ kiện. Sản phẩm trong bộ dữ liệu minh họa cho đồ án; giá và tồn kho dùng cho bản demo.",
+    "warranty": "Xác nhận với cửa hàng",
+    "sample_data": true,
+    "data_source": "https://dummyjson.com/products/103",
+    "image_sources": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/1.webp"
+    ]
+  },
+  {
+    "sku": "WEB0104",
+    "name": "Apple iPhone Charger",
+    "category": "Phụ kiện",
+    "price": 500000,
+    "cost": 0,
+    "stock": 20,
+    "min_stock": 3,
+    "brand": "Apple",
+    "image_path": [
+      "assets/images/catalog/WEB0104-0.webp",
+      "assets/images/catalog/WEB0104-1.webp"
+    ],
+    "online_enabled": true,
+    "featured": false,
+    "description": "Apple iPhone Charger thuộc nhóm phụ kiện. Sản phẩm trong bộ dữ liệu minh họa cho đồ án; giá và tồn kho dùng cho bản demo.",
+    "warranty": "Xác nhận với cửa hàng",
+    "sample_data": true,
+    "data_source": "https://dummyjson.com/products/104",
+    "image_sources": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/1.webp",
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/2.webp"
+    ]
+  },
+  {
+    "sku": "WEB0105",
+    "name": "Apple MagSafe Battery Pack",
+    "category": "Phụ kiện",
+    "price": 2500000,
+    "cost": 0,
+    "stock": 20,
+    "min_stock": 3,
+    "brand": "Apple",
+    "image_path": [
+      "assets/images/catalog/WEB0105-0.webp",
+      "assets/images/catalog/WEB0105-1.webp"
+    ],
+    "online_enabled": true,
+    "featured": false,
+    "description": "Apple MagSafe Battery Pack thuộc nhóm phụ kiện. Sản phẩm trong bộ dữ liệu minh họa cho đồ án; giá và tồn kho dùng cho bản demo.",
+    "warranty": "Xác nhận với cửa hàng",
+    "sample_data": true,
+    "data_source": "https://dummyjson.com/products/105",
+    "image_sources": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/1.webp",
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/2.webp"
+    ]
+  },
+  {
+    "sku": "WEB0106",
+    "name": "Apple Watch Series 4 Gold",
+    "category": "Phụ kiện",
+    "price": 8700000,
+    "cost": 0,
+    "stock": 20,
+    "min_stock": 3,
+    "brand": "Apple",
+    "image_path": [
+      "assets/images/catalog/WEB0106-0.webp",
+      "assets/images/catalog/WEB0106-1.webp"
+    ],
+    "online_enabled": true,
+    "featured": false,
+    "description": "Apple Watch Series 4 Gold thuộc nhóm phụ kiện. Sản phẩm trong bộ dữ liệu minh họa cho đồ án; giá và tồn kho dùng cho bản demo.",
+    "warranty": "Xác nhận với cửa hàng",
+    "sample_data": true,
+    "data_source": "https://dummyjson.com/products/106",
+    "image_sources": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/1.webp",
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/2.webp"
+    ]
+  },
+  {
+    "sku": "WEB0107",
+    "name": "Beats Flex Wireless Earphones",
+    "category": "Tai nghe",
+    "price": 1200000,
+    "cost": 0,
+    "stock": 20,
+    "min_stock": 3,
+    "brand": "Beats",
+    "image_path": [
+      "assets/images/catalog/WEB0107-0.webp"
+    ],
+    "online_enabled": true,
+    "featured": false,
+    "description": "Beats Flex Wireless Earphones thuộc nhóm tai nghe. Sản phẩm trong bộ dữ liệu minh họa cho đồ án; giá và tồn kho dùng cho bản demo.",
+    "warranty": "Xác nhận với cửa hàng",
+    "sample_data": true,
+    "data_source": "https://dummyjson.com/products/107",
+    "image_sources": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/1.webp"
+    ]
+  },
+  {
+    "sku": "WEB0108",
+    "name": "iPhone 12 Silicone Case with MagSafe Plum",
+    "category": "Phụ kiện",
+    "price": 700000,
+    "cost": 0,
+    "stock": 20,
+    "min_stock": 3,
+    "brand": "Apple",
+    "image_path": [
+      "assets/images/catalog/WEB0108-0.webp",
+      "assets/images/catalog/WEB0108-1.webp"
+    ],
+    "online_enabled": true,
+    "featured": false,
+    "description": "iPhone 12 Silicone Case with MagSafe Plum thuộc nhóm phụ kiện. Sản phẩm trong bộ dữ liệu minh họa cho đồ án; giá và tồn kho dùng cho bản demo.",
+    "warranty": "Xác nhận với cửa hàng",
+    "sample_data": true,
+    "data_source": "https://dummyjson.com/products/108",
+    "image_sources": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/1.webp",
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/2.webp"
+    ]
+  },
+  {
+    "sku": "WEB0123",
+    "name": "iPhone 13 Pro",
+    "category": "Điện thoại",
+    "price": 27500000,
+    "cost": 0,
+    "stock": 20,
+    "min_stock": 3,
+    "brand": "Apple",
+    "image_path": [
+      "assets/images/catalog/WEB0123-0.webp",
+      "assets/images/catalog/WEB0123-1.webp"
+    ],
+    "online_enabled": true,
+    "featured": true,
+    "description": "iPhone 13 Pro thuộc nhóm điện thoại. Sản phẩm trong bộ dữ liệu minh họa cho đồ án; giá và tồn kho dùng cho bản demo.",
+    "warranty": "Xác nhận với cửa hàng",
+    "sample_data": true,
+    "data_source": "https://dummyjson.com/products/123",
+    "image_sources": [
+      "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/1.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/2.webp"
+    ]
+  },
+  {
+    "sku": "WEB0124",
+    "name": "iPhone X",
+    "category": "Điện thoại",
+    "price": 22500000,
+    "cost": 0,
+    "stock": 20,
+    "min_stock": 3,
+    "brand": "Apple",
+    "image_path": [
+      "assets/images/catalog/WEB0124-0.webp",
+      "assets/images/catalog/WEB0124-1.webp"
+    ],
+    "online_enabled": true,
+    "featured": false,
+    "description": "iPhone X thuộc nhóm điện thoại. Sản phẩm trong bộ dữ liệu minh họa cho đồ án; giá và tồn kho dùng cho bản demo.",
+    "warranty": "Xác nhận với cửa hàng",
+    "sample_data": true,
+    "data_source": "https://dummyjson.com/products/124",
+    "image_sources": [
+      "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/1.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/2.webp"
+    ]
+  },
+  {
+    "sku": "WEB0125",
+    "name": "Oppo A57",
+    "category": "Điện thoại",
+    "price": 6200000,
+    "cost": 0,
+    "stock": 20,
+    "min_stock": 3,
+    "brand": "Oppo",
+    "image_path": [
+      "assets/images/catalog/WEB0125-0.webp",
+      "assets/images/catalog/WEB0125-1.webp"
+    ],
+    "online_enabled": true,
+    "featured": false,
+    "description": "Oppo A57 thuộc nhóm điện thoại. Sản phẩm trong bộ dữ liệu minh họa cho đồ án; giá và tồn kho dùng cho bản demo.",
+    "warranty": "Xác nhận với cửa hàng",
+    "sample_data": true,
+    "data_source": "https://dummyjson.com/products/125",
+    "image_sources": [
+      "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/1.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/2.webp"
+    ]
+  },
+  {
+    "sku": "WEB0126",
+    "name": "Oppo F19 Pro Plus",
+    "category": "Điện thoại",
+    "price": 10000000,
+    "cost": 0,
+    "stock": 20,
+    "min_stock": 3,
+    "brand": "Oppo",
+    "image_path": [
+      "assets/images/catalog/WEB0126-0.webp",
+      "assets/images/catalog/WEB0126-1.webp"
+    ],
+    "online_enabled": true,
+    "featured": false,
+    "description": "Oppo F19 Pro Plus thuộc nhóm điện thoại. Sản phẩm trong bộ dữ liệu minh họa cho đồ án; giá và tồn kho dùng cho bản demo.",
+    "warranty": "Xác nhận với cửa hàng",
+    "sample_data": true,
+    "data_source": "https://dummyjson.com/products/126",
+    "image_sources": [
+      "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/1.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/2.webp"
+    ]
+  },
+  {
+    "sku": "WEB0128",
+    "name": "Realme C35",
+    "category": "Điện thoại",
+    "price": 3700000,
+    "cost": 0,
+    "stock": 20,
+    "min_stock": 3,
+    "brand": "Realme",
+    "image_path": [
+      "assets/images/catalog/WEB0128-0.webp",
+      "assets/images/catalog/WEB0128-1.webp"
+    ],
+    "online_enabled": true,
+    "featured": false,
+    "description": "Realme C35 thuộc nhóm điện thoại. Sản phẩm trong bộ dữ liệu minh họa cho đồ án; giá và tồn kho dùng cho bản demo.",
+    "warranty": "Xác nhận với cửa hàng",
+    "sample_data": true,
+    "data_source": "https://dummyjson.com/products/128",
+    "image_sources": [
+      "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/1.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/2.webp"
+    ]
+  },
+  {
+    "sku": "WEB0131",
+    "name": "Samsung Galaxy S7",
+    "category": "Điện thoại",
+    "price": 7500000,
+    "cost": 0,
+    "stock": 20,
+    "min_stock": 3,
+    "brand": "Samsung",
+    "image_path": [
+      "assets/images/catalog/WEB0131-0.webp",
+      "assets/images/catalog/WEB0131-1.webp"
+    ],
+    "online_enabled": true,
+    "featured": false,
+    "description": "Samsung Galaxy S7 thuộc nhóm điện thoại. Sản phẩm trong bộ dữ liệu minh họa cho đồ án; giá và tồn kho dùng cho bản demo.",
+    "warranty": "Xác nhận với cửa hàng",
+    "sample_data": true,
+    "data_source": "https://dummyjson.com/products/131",
+    "image_sources": [
+      "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/1.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/2.webp"
+    ]
+  },
+  {
+    "sku": "WEB0132",
+    "name": "Samsung Galaxy S8",
+    "category": "Điện thoại",
+    "price": 12500000,
+    "cost": 0,
+    "stock": 20,
+    "min_stock": 3,
+    "brand": "Samsung",
+    "image_path": [
+      "assets/images/catalog/WEB0132-0.webp",
+      "assets/images/catalog/WEB0132-1.webp"
+    ],
+    "online_enabled": true,
+    "featured": false,
+    "description": "Samsung Galaxy S8 thuộc nhóm điện thoại. Sản phẩm trong bộ dữ liệu minh họa cho đồ án; giá và tồn kho dùng cho bản demo.",
+    "warranty": "Xác nhận với cửa hàng",
+    "sample_data": true,
+    "data_source": "https://dummyjson.com/products/132",
+    "image_sources": [
+      "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/1.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/2.webp"
+    ]
+  },
+  {
+    "sku": "WEB0133",
+    "name": "Samsung Galaxy S10",
+    "category": "Điện thoại",
+    "price": 17500000,
+    "cost": 0,
+    "stock": 20,
+    "min_stock": 3,
+    "brand": "Samsung",
+    "image_path": [
+      "assets/images/catalog/WEB0133-0.webp",
+      "assets/images/catalog/WEB0133-1.webp"
+    ],
+    "online_enabled": true,
+    "featured": false,
+    "description": "Samsung Galaxy S10 thuộc nhóm điện thoại. Sản phẩm trong bộ dữ liệu minh họa cho đồ án; giá và tồn kho dùng cho bản demo.",
+    "warranty": "Xác nhận với cửa hàng",
+    "sample_data": true,
+    "data_source": "https://dummyjson.com/products/133",
+    "image_sources": [
+      "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/1.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/2.webp"
+    ]
+  },
+  {
+    "sku": "WEB0159",
+    "name": "iPad Mini 2021 Starlight",
+    "category": "Máy tính bảng",
+    "price": 12500000,
+    "cost": 0,
+    "stock": 20,
+    "min_stock": 3,
+    "brand": "Apple",
+    "image_path": [
+      "assets/images/catalog/WEB0159-0.webp",
+      "assets/images/catalog/WEB0159-1.webp"
+    ],
+    "online_enabled": true,
+    "featured": true,
+    "description": "iPad Mini 2021 Starlight thuộc nhóm máy tính bảng. Sản phẩm trong bộ dữ liệu minh họa cho đồ án; giá và tồn kho dùng cho bản demo.",
+    "warranty": "Xác nhận với cửa hàng",
+    "sample_data": true,
+    "data_source": "https://dummyjson.com/products/159",
+    "image_sources": [
+      "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/1.webp",
+      "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/2.webp"
+    ]
+  },
+  {
+    "sku": "WEB0160",
+    "name": "Samsung Galaxy Tab S8 Plus Grey",
+    "category": "Máy tính bảng",
+    "price": 15000000,
+    "cost": 0,
+    "stock": 20,
+    "min_stock": 3,
+    "brand": "Samsung",
+    "image_path": [
+      "assets/images/catalog/WEB0160-0.webp",
+      "assets/images/catalog/WEB0160-1.webp"
+    ],
+    "online_enabled": true,
+    "featured": false,
+    "description": "Samsung Galaxy Tab S8 Plus Grey thuộc nhóm máy tính bảng. Sản phẩm trong bộ dữ liệu minh họa cho đồ án; giá và tồn kho dùng cho bản demo.",
+    "warranty": "Xác nhận với cửa hàng",
+    "sample_data": true,
+    "data_source": "https://dummyjson.com/products/160",
+    "image_sources": [
+      "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/1.webp",
+      "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/2.webp"
+    ]
+  }
+]

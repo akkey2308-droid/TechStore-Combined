@@ -1,0 +1,596 @@
+[
+  {
+    "sku": "DT001",
+    "brand": "Apple",
+    "description": "iPhone 15 Pro Max 256GB phục vụ liên lạc, chụp ảnh và giải trí di động.\n\nĐiểm đáng chú ý: hệ điều hành khi ra mắt: iOS 17; chipset: Apple A17 Pro 6 nhân; dung lượng ram: 8 GB.",
+    "specifications": "Hệ điều hành khi ra mắt: iOS 17\nChipset: Apple A17 Pro 6 nhân\nDung lượng RAM: 8 GB\nBộ nhớ trong: 256 GB\nLoại CPU: CPU 6 lõi mới với 2 lõi hiệu năng và 4 lõi hiệu suất\nGPU: GPU 6 nhân mới\nKích thước màn hình: 6.7 inches\nCông nghệ màn hình: Super Retina XDR OLED\nĐộ phân giải màn hình: 2796 x 1290-pixel\nTính năng màn hình: Tốc độ làm mới 120Hz 460 ppi 2000 nits HDR True Tone Dải màu rộng (P3) Haptic Touch Tỷ lệ tương phản 2.000.000:1\nCamera sau: Camera chính: 48MP, 24 mm, ƒ/1.78 Camera góc siêu rộng: 12 MP, 13 mm, ƒ/2.2 Camera Tele: 12 MP\nCamera trước: 12MP, ƒ/1.9\nPin: 4422 mAh\nHỗ trợ mạng: 5G\nThẻ SIM: 2 SIM (nano‑SIM và eSIM)\nCông nghệ NFC: Có\nThời điểm ra mắt: 09/2023",
+    "warranty": "Liên hệ cửa hàng xác nhận theo sản phẩm",
+    "specification_source": "https://cellphones.com.vn/iphone-15-pro-max.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.187Z"
+    }
+  },
+  {
+    "sku": "DT002",
+    "brand": "Apple",
+    "description": "iPhone 15 128GB phục vụ liên lạc, chụp ảnh và giải trí di động.\n\nĐiểm đáng chú ý: hệ điều hành khi ra mắt: iOS 17; chipset: Apple A16 Bionic 6 nhân; dung lượng ram: 6 GB.",
+    "specifications": "Hệ điều hành khi ra mắt: iOS 17\nChipset: Apple A16 Bionic 6 nhân\nDung lượng RAM: 6 GB\nBộ nhớ trong: 128 GB\nLoại CPU: CPU 6 lõi với 2 lõi hiệu năng và 4 lõi tiết kiệm điện\nGPU: 5‑core GPU\nKích thước màn hình: 6.1 inches\nCông nghệ màn hình: Super Retina XDR OLED\nĐộ phân giải màn hình: 2556 x 1179 pixels\nTính năng màn hình: Dynamic Island HDR display True Tone Wide color (P3) Haptic Touch Lớp phủ oleophobia chống dấu vân tay Độ sáng tối đa: 2000 nits Mặt kính cảm ứng: Kính cường lực Ceramic Shield Tần số quét 60 Hz\nCamera sau: Chính 48 MP & Phụ 12 MP\nCamera trước: 12MP, ƒ/1.9\nPin: 3349 mAh\nHỗ trợ mạng: 5G\nThẻ SIM: 2 SIM (nano‑SIM và eSIM)\nCông nghệ NFC: Có\nThời điểm ra mắt: 09/2023",
+    "warranty": "Liên hệ cửa hàng xác nhận theo sản phẩm",
+    "specification_source": "https://cellphones.com.vn/iphone-15.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.188Z"
+    }
+  },
+  {
+    "sku": "DT003",
+    "brand": "Samsung",
+    "description": "Samsung Galaxy S24 Ultra phục vụ liên lạc, chụp ảnh và giải trí di động.\n\nĐiểm đáng chú ý: hệ điều hành khi ra mắt: Android 14, One UI 6.1; chipset: Snapdragon 8 Gen 3 For Galaxy; dung lượng ram: 12 GB.",
+    "specifications": "Hệ điều hành khi ra mắt: Android 14, One UI 6.1\nChipset: Snapdragon 8 Gen 3 For Galaxy\nDung lượng RAM: 12 GB\nBộ nhớ trong: 256 GB\nLoại CPU: 3.39GHz,3.1GHz,2.9GHz,2.2GHz\nGPU: Adreno 750 (1 GHz)\nKích thước màn hình: 6.8 inches\nCông nghệ màn hình: Dynamic AMOLED 2X\nĐộ phân giải màn hình: 1440 x 3120 pixels\nTính năng màn hình: Độ sáng cao nhất 2,600 nits, 120Hz, Corning® Gorilla® Armor®, 16 triệu màu\nCamera sau: Camera chính: 200MP, Laser AF, OIS Camera: 50MP,  PDAF, OIS, zoom quang học 5x Camera tele: 10MP Camera góc siêu rộng: 12 MP, f/2.2, 13mm, 120˚\nCamera trước: 12 MP, f/2.2\nPin: 5,000mAh\nHỗ trợ mạng: 5G\nThẻ SIM: SIM 1 + SIM 2 / SIM 1 + eSIM / 2 eSIM\nCông nghệ NFC: Có\nThời điểm ra mắt: 1/2024",
+    "warranty": "Liên hệ cửa hàng xác nhận theo sản phẩm",
+    "specification_source": "https://cellphones.com.vn/samsung-galaxy-s24-ultra.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.188Z"
+    }
+  },
+  {
+    "sku": "DT004",
+    "brand": "Samsung",
+    "description": "Samsung Galaxy A55 phục vụ liên lạc, chụp ảnh và giải trí di động.\n\nĐiểm đáng chú ý: hệ điều hành khi ra mắt: Android 14; chipset: Exynos 1480 4nm 2.4GHz; dung lượng ram: 8 GB.",
+    "specifications": "Hệ điều hành khi ra mắt: Android 14\nChipset: Exynos 1480 4nm 2.4GHz\nDung lượng RAM: 8 GB\nBộ nhớ trong: 128 GB\nLoại CPU: 4 nhân 2.7 GHz & 4 nhân 2.0 GHz\nGPU: AMD Titan 1WGP\nKích thước màn hình: 6.6 inches\nCông nghệ màn hình: Super AMOLED\nĐộ phân giải màn hình: 1080 x 2340 pixels (FullHD+)\nTính năng màn hình: Tần số quét 120Hz, 1000nits 96% DCI-P3, 1000 nits, Gorilla Glass 7+\nCamera sau: Camera chính: 50 MP OIS+HDR Camera góc rộng: 12MP Camera macro: 5MP\nCamera trước: 32 MP\nPin: 5000 mAh\nHỗ trợ mạng: 5G\nThẻ SIM: 2 SIM (Nano-SIM)\nCông nghệ NFC: Có\nThời điểm ra mắt: 03/2024",
+    "warranty": "Liên hệ cửa hàng xác nhận theo sản phẩm",
+    "specification_source": "https://cellphones.com.vn/samsung-galaxy-a55.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.188Z"
+    }
+  },
+  {
+    "sku": "DT005",
+    "brand": "Xiaomi",
+    "description": "Xiaomi 14 phục vụ liên lạc, chụp ảnh và giải trí di động.\n\nĐiểm đáng chú ý: hệ điều hành khi ra mắt: Android 14; chipset: Qualcomm Snapdragon 8 Gen 3 (4 nm); dung lượng ram: 12 GB.",
+    "specifications": "Hệ điều hành khi ra mắt: Android 14\nChipset: Qualcomm Snapdragon 8 Gen 3 (4 nm)\nDung lượng RAM: 12 GB\nBộ nhớ trong: 256 GB\nGPU: Adreno 750\nKích thước màn hình: 6.36 inches\nCông nghệ màn hình: LTPO OLED\nĐộ phân giải màn hình: 1200 x 2670 pixels,\nTính năng màn hình: Tần số quét màn hình 120 Hz, Màn hình siêu thị 1,5K, 68 tỷ màu, Dolby Vision, HDR10+, 2800 nits, HDR Vivid\nCamera sau: Camera góc rộng: 50 MP, f/1.6, 23mm, 2.4µm, PDAF, OIS Camera chụp xa: 50 MP, f/1.9, 50mm, 1/2.88\", 0.61µm, PDAF, 2x optical zoom Camera góc siêu rộng: 50 MP, f/1.8, 12mm, 122˚, 1/2.51\", PDAF\nCamera trước: Camera góc rộng: 32 MP, f/ 2.2, PDAF\nPin: 4610 mAh\nHỗ trợ mạng: 5G\nThẻ SIM: 2 SIM (Nano-SIM)\nCông nghệ NFC: Có",
+    "warranty": "Liên hệ cửa hàng xác nhận theo sản phẩm",
+    "specification_source": "https://cellphones.com.vn/xiaomi-14.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.189Z"
+    }
+  },
+  {
+    "sku": "DT006",
+    "brand": "OPPO",
+    "description": "OPPO Reno11 F phục vụ liên lạc, chụp ảnh và giải trí di động.\n\nĐiểm đáng chú ý: kích thước màn hình: 6.7 inches; công nghệ màn hình: OLED; camera sau: Camera góc rộng: 64 MP, f/1.7, 25mm, 1/2.0\", 0.7µm, PDAF Camera góc siêu rộng: 8 MP, f/2.2, 16mm, 112˚, 1/4.0\".",
+    "specifications": "Kích thước màn hình: 6.7 inches\nCông nghệ màn hình: OLED\nCamera sau: Camera góc rộng: 64 MP, f/1.7, 25mm, 1/2.0\", 0.7µm, PDAF Camera góc siêu rộng: 8 MP, f/2.2, 16mm, 112˚, 1/4.0\", 1.12µm Camera macro: 2 MP, f/2.4\nCamera trước: Camera góc rộng: 32 MP, f/2.4, 22mm, 1/2.74\", 0.8µm\nChipset: Mediatek Dimensity 7050 (6 nm)\nCông nghệ NFC: Có\nDung lượng RAM: 8 GB\nBộ nhớ trong: 256 GB\nPin: 5000 mAh\nThẻ SIM: 2 SIM (Nano-SIM)\nHệ điều hành: Android 13\nĐộ phân giải màn hình: 1080 x 2412 pixels\nTính năng màn hình: Màn hình OLED cong 2,5D Tần số quét 120Hz 1,07 tỷ màu 394PPI Dolby Vision HDR10+ Tỷ lệ màn hình 93,4%\nLoại CPU: Octa-core (2x2.6 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)",
+    "warranty": "Liên hệ cửa hàng xác nhận theo sản phẩm",
+    "specification_source": "https://cellphones.com.vn/oppo-reno11-f-5g-8gb-256gb-tim.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.189Z"
+    }
+  },
+  {
+    "sku": "DT007",
+    "brand": "Google",
+    "description": "Pixel 8 hướng đến trải nghiệm Android và chụp ảnh hằng ngày trong thiết kế gọn. Màn hình OLED hỗ trợ thao tác mượt và hiển thị tương phản cao.\n\nĐiểm đáng chú ý: chip xử lý: Google Tensor G3; ram: 8 GB; màn hình: OLED 6,2 inch, tối đa 120 Hz.",
+    "specifications": "Chip xử lý: Google Tensor G3\nRAM: 8 GB\nMàn hình: OLED 6,2 inch, tối đa 120 Hz\nCamera chính: 50 MP\nKết nối sạc: USB-C\nDung lượng lưu trữ: 128 / 256 GB tùy phiên bản",
+    "warranty": "Liên hệ cửa hàng xác nhận theo sản phẩm",
+    "specification_source": "https://www.didongmy.com/google-pixel-8-cu-99",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.189Z"
+    }
+  },
+  {
+    "sku": "LT001",
+    "brand": "Apple",
+    "description": "MacBook Air M3 13 inch phù hợp làm việc, học tập và sử dụng các ứng dụng trên máy tính. Thông số bên dưới tham khảo cấu hình tại nguồn: Macbook Air M3 13 inch 2024. Các cấu hình cùng dòng có thể khác CPU, RAM và SSD; xác nhận mã máy trước khi mua.\n\nĐiểm đáng chú ý: loại card đồ họa: GPU 8 Lõi; dung lượng ram: 8GB; ổ cứng: 256GB SSD.",
+    "specifications": "Loại card đồ họa: GPU 8 Lõi\nDung lượng RAM: 8GB\nỔ cứng: 256GB SSD\nHệ điều hành khi ra mắt: MacOS\nLoại CPU: CPU Apple M3 8 Lõi Neural Engine 16 lõi\nKích thước màn hình: 13.6 inches\nCông nghệ màn hình: True Tone\nCổng giao tiếp: Cổng sạc MagSafe 3 Hai cổng Thunderbolt / USB 4",
+    "warranty": "Liên hệ cửa hàng xác nhận theo sản phẩm",
+    "specification_source": "https://cellphones.com.vn/macbook-air-m3-13-inch-2024.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.190Z"
+    }
+  },
+  {
+    "sku": "LT002",
+    "brand": "Apple",
+    "description": "MacBook Pro 14 M3 Pro phù hợp làm việc, học tập và sử dụng các ứng dụng trên máy tính. Thông số bên dưới tham khảo cấu hình tại nguồn: Macbook Pro 14 inch M3 Pro. Các cấu hình cùng dòng có thể khác CPU, RAM và SSD; xác nhận mã máy trước khi mua.\n\nĐiểm đáng chú ý: loại card đồ họa: 14 nhân Neural Engine 16 nhân; dung lượng ram: 18GB; ổ cứng: 512GB.",
+    "specifications": "Loại card đồ họa: 14 nhân Neural Engine 16 nhân\nDung lượng RAM: 18GB\nỔ cứng: 512GB\nLoại CPU: Apple M3 Pro 12 nhân\nKích thước màn hình: 14.2 inches\nĐộ phân giải màn hình: 3024 x 1964 pixels\nCông nghệ màn hình: Độ sáng XDR: 1000 nit liên tục ở chế độ toàn màn hình Độ sáng đỉnh 1600 nit (chỉ nội dung HDR) True Tone ProMotion\nCổng giao tiếp: Hai cổng Thunderbolt / USB 4 (USB-C) Ba cổng Thunderbolt 4 (USB-C) Cổng HDMI Cổng HDMI Khe thẻ nhớ SDXC Jack 3.5mm",
+    "warranty": "Liên hệ cửa hàng xác nhận theo sản phẩm",
+    "specification_source": "https://cellphones.com.vn/macbook-pro-14-inch-m3-pro-2023-18gb-512gb-sac-96w.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.190Z"
+    }
+  },
+  {
+    "sku": "LT003",
+    "brand": "Dell",
+    "description": "Dell XPS 13 Plus phù hợp làm việc, học tập và sử dụng các ứng dụng trên máy tính. Thông số bên dưới tham khảo cấu hình tại nguồn: Laptop Dell XPS 13 PLUS 9320 1Y0WG Cũ - Đẹp. Các cấu hình cùng dòng có thể khác CPU, RAM và SSD; xác nhận mã máy trước khi mua.\n\nĐiểm đáng chú ý: loại card đồ họa: Intel Iris Xe Graphics; dung lượng ram: 16GB; loại ram: LPDDR5 6000Mhz.",
+    "specifications": "Loại card đồ họa: Intel Iris Xe Graphics\nDung lượng RAM: 16GB\nLoại RAM: LPDDR5 6000Mhz\nỔ cứng: 512GB M.2 PCIe NVMe SSD\nKích thước màn hình: 13.4 inches\nCông nghệ màn hình: 400 nit, InfinityEdge\nPin: 3 Cell, 55 Wh\nHệ điều hành: Windows 11 Home Single Language\nĐộ phân giải màn hình: 3456 x 2160 pixels\nLoại CPU: Intel Core i7-1360P upto 5.00 GHz,  12 cores 16 threads",
+    "warranty": "Liên hệ cửa hàng xác nhận theo sản phẩm",
+    "specification_source": "https://cellphones.com.vn/laptop-dell-xps-13-plus-9320-1y0wg-cu-dep.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.190Z"
+    }
+  },
+  {
+    "sku": "LT004",
+    "brand": "Asus",
+    "description": "Asus ROG Strix G16 phù hợp làm việc, học tập và sử dụng các ứng dụng trên máy tính. Thông số bên dưới tham khảo cấu hình tại nguồn: Laptop ASUS ROG Strix G16 G614PP-RV262W. Các cấu hình cùng dòng có thể khác CPU, RAM và SSD; xác nhận mã máy trước khi mua.\n\nĐiểm đáng chú ý: loại card đồ họa: NVIDIA GeForce RTX 5070 8GB GDDR7 AMD Radeon Graphics; dung lượng ram: 16GB; loại ram: DDR5-5200 SO-DIMM.",
+    "specifications": "Loại card đồ họa: NVIDIA GeForce RTX 5070 8GB GDDR7 AMD Radeon Graphics\nDung lượng RAM: 16GB\nLoại RAM: DDR5-5200 SO-DIMM\nSố khe ram: 2 khe (Nâng cấp tối đa 64GB)\nỔ cứng: 512GB PCIe 4.0 NVMe M.2 SSD (2 Khe cắm M.2 hỗ trợ cả SATA hoặc NVMe, tối đa 2TB)\nHệ điều hành khi ra mắt: Windows 11 Home\nLoại CPU: AMD Ryzen 9 8940HX 2.4GHz (80MB Cache, up to 5.3GHz, 16 lõi, 32 luồng)\nKích thước màn hình: 16 inches\nĐộ phân giải màn hình: 1920 x 1200 pixels (WUXGA)\nPin: 90WHrs, 4S1P, 4-cell Li-ion Sạc từ 0-50% trong 30 phút\nCông nghệ màn hình: Độ sáng 300 nits Màn hình chống chói Tỷ lệ tương phản 1000:1, dải màu 100% sRGB Thời gian phản hồi 3ms (G2G), góc nhìn 170 độ Công nghệ G-Sync và Dolby Vision HDR Hệ thống tản nhiệt ROG Intelligent Cooling\nCổng giao tiếp: 2 x USB 3.2 Gen 2 Type-A (10Gbps) 2 x USB 4 Type-C (DisplayPort / G-SYNC, 40Gbps; tích hợp sạc Power Delivery ở cổng thứ nhất) 1 x HDMI 2.1 FRL 1 x Jack âm thanh combo 3.5 mm 1 x RJ45 LAN Mảng micro tích hợp",
+    "warranty": "Liên hệ cửa hàng xác nhận theo sản phẩm",
+    "specification_source": "https://cellphones.com.vn/laptop-asus-rog-strix-g16-g614pp-rv262w.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.190Z"
+    }
+  },
+  {
+    "sku": "LT005",
+    "brand": "Lenovo",
+    "description": "Lenovo ThinkPad X1 Carbon phù hợp làm việc, học tập và sử dụng các ứng dụng trên máy tính. Thông số bên dưới tham khảo cấu hình tại nguồn: Laptop Lenovo Thinkpad X1 Carbon gen 8. Các cấu hình cùng dòng có thể khác CPU, RAM và SSD; xác nhận mã máy trước khi mua.\n\nĐiểm đáng chú ý: loại card đồ họa: Intel UHD 620; dung lượng ram: 16GB; loại ram: LPDDR3 2133MHz.",
+    "specifications": "Loại card đồ họa: Intel UHD 620\nDung lượng RAM: 16GB\nLoại RAM: LPDDR3 2133MHz\nỔ cứng: 512GB PCIe NVMe M.2SSD\nHệ điều hành khi ra mắt: Windows 10\nLoại CPU: Intel Core i7 10610U (4 lõi / 8 luồng, 1.8GHz up to 4.9GHz, 8MB)\nKích thước màn hình: 14 inches\nĐộ phân giải màn hình: 1920 x 1080 pixels (FullHD)\nPin: 51WHr Li-ion\nCông nghệ màn hình: Độ sáng 400Nits Độ phủ màu 72% sRGB LED backlight\nCổng giao tiếp: 2 x USB 3.1 Gen 1 2 x USB 3.1 Type-C Gen 2 / Thunderbolt 3 (displayport) 1 x HDMI 1.4b 1 x jack cắm headphone / microphone Khe đọc thẻ MicroSD 1 x Đầu nối bên",
+    "warranty": "Liên hệ cửa hàng xác nhận theo sản phẩm",
+    "specification_source": "https://cellphones.com.vn/laptop-lenovo-thinkpad-x1-carbon-gen-8.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.191Z"
+    }
+  },
+  {
+    "sku": "LT006",
+    "brand": "HP",
+    "description": "HP Pavilion 15 phù hợp làm việc, học tập và sử dụng các ứng dụng trên máy tính. Thông số bên dưới tham khảo cấu hình tại nguồn: Laptop HP Pavilion 15-EG0007TX. Các cấu hình cùng dòng có thể khác CPU, RAM và SSD; xác nhận mã máy trước khi mua.\n\nĐiểm đáng chú ý: loại card đồ họa: NVIDIA GeForce MX450 2GB GDDR5; dung lượng ram: 8GB; loại ram: DDR4 3200MHz, 2 khe cắm, hỗ trợ tối đa 32GB.",
+    "specifications": "Loại card đồ họa: NVIDIA GeForce MX450 2GB GDDR5\nDung lượng RAM: 8GB\nLoại RAM: DDR4 3200MHz, 2 khe cắm, hỗ trợ tối đa 32GB\nỔ cứng: 512GB PCIe NVMe M.2 SSD\nHệ điều hành khi ra mắt: Windows 10 Home SL\nLoại CPU: Intel Core  i7-1165G7  tốc độ 2.80GHz tối đa lên đến 4.70GHz, 12MB bộ nhớ đệm\nKích thước màn hình: 15.6 inches\nĐộ phân giải màn hình: 1920 x 1080 pixels (FullHD)\nPin: 3Cell 41Whrs\nCông nghệ màn hình: Độ sáng 250 nit, màn hình chống chói, 45% NTSC\nCổng giao tiếp: 1 x SuperSpeed USB Type-C(USB Power Delivery, DisplayPort™ 1.4, HP Sleep and Charge) 2 x SuperSpeed USB Type-A 5Gbps 1 x HDMI 2.0 1 x headphone/microphone combo",
+    "warranty": "Liên hệ cửa hàng xác nhận theo sản phẩm",
+    "specification_source": "https://cellphones.com.vn/laptop-hp-pavilion-15-eg0007tx.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.191Z"
+    }
+  },
+  {
+    "sku": "LT007",
+    "brand": "Acer",
+    "description": "Acer Nitro 5 phù hợp làm việc, học tập và sử dụng các ứng dụng trên máy tính. Thông số bên dưới tham khảo cấu hình tại nguồn: Laptop Acer Nitro 5 2020 (AN515-55). Các cấu hình cùng dòng có thể khác CPU, RAM và SSD; xác nhận mã máy trước khi mua.\n\nĐiểm đáng chú ý: loại card đồ họa: NVIDIA GeForce GTX 1650Ti 4GB GDDR6 + Intel UHD Graphics; dung lượng ram: 8GB; loại ram: DDR4 3200MHz, 2 khe cắm, hỗ trợ tối đa 32GB.",
+    "specifications": "Loại card đồ họa: NVIDIA GeForce GTX 1650Ti 4GB GDDR6 + Intel UHD Graphics\nDung lượng RAM: 8GB\nLoại RAM: DDR4 3200MHz, 2 khe cắm, hỗ trợ tối đa 32GB\nỔ cứng: 512GB SSD M.2 PCIE (Còn trống 1 khe SSD M.2 PCIE và 1 khe 2.5\" SATA)\nHệ điều hành khi ra mắt: Windows 10 Home\nLoại CPU: Intel Core i5-10300H 2.5GHz up to 4.5GHz 8MB\nKích thước màn hình: 15.6 inches\nĐộ phân giải màn hình: 1920 x 1080 pixels (FullHD)\nPin: 4 Cell 57.5WHr\nCông nghệ màn hình: 15.6\" FHD (1920 x 1080) IPS, 144Hz, Anti-Glare\nCổng giao tiếp: 3x USB 3.1 Gen 1, 1x USB 3.2 Gen 2 Type C, 1x HDMI, RJ45\nTính năng khác: Webcam\tHD Webcam",
+    "warranty": "Liên hệ cửa hàng xác nhận theo sản phẩm",
+    "specification_source": "https://cellphones.com.vn/laptop-gaming-acer-nitro-5-an515.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.191Z"
+    }
+  },
+  {
+    "sku": "TN001",
+    "brand": "Apple",
+    "description": "AirPods Pro 2 phù hợp nghe nhạc và đàm thoại trên thiết bị tương thích.",
+    "specifications": "Công nghệ âm thanh: Active Noise Cancellation Chip Apple H2 Adaptive EQ\nMicro: Có\nPhương thức điều khiển: Cảm ứng chạm\nHãng sản xuất: Apple Chính hãng",
+    "warranty": "Liên hệ cửa hàng xác nhận theo sản phẩm",
+    "specification_source": "https://cellphones.com.vn/apple-airpods-pro-2022.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.191Z"
+    }
+  },
+  {
+    "sku": "TN002",
+    "brand": "Apple",
+    "description": "AirPods 4 phù hợp nghe nhạc và đàm thoại trên thiết bị tương thích.\n\nĐiểm đáng chú ý: kích thước: Tai nghe: 30.2 x 18.3 x 18.1 mm Hộp sạc: 46.2 x 50.1 x 21.2 mm; trọng lượng: Tai nghe: 4.3g Hộp sạc: 32.3g; công nghệ âm thanh: Trình điều khiển Apple với độ lệch tương phản cao có thể tùy chỉnh Bộ khuếch đại với độ lệch tương phản cao có.",
+    "specifications": "Kích thước: Tai nghe: 30.2 x 18.3 x 18.1 mm Hộp sạc: 46.2 x 50.1 x 21.2 mm\nTrọng lượng: Tai nghe: 4.3g Hộp sạc: 32.3g\nCông nghệ âm thanh: Trình điều khiển Apple với độ lệch tương phản cao có thể tùy chỉnh Bộ khuếch đại với độ lệch tương phản cao có thể tùy chỉnh Tách Lời Nói Chế độ Âm Thanh Không Gian Cá Nhân Hóa với tính năng theo dõi chuyển động đầu chủ động EQ Thích Ứng H\nMicro: Có\nThời lượng sử dụng Pin: Thời gian nghe lên đến 5 giờ với một lần sạc Thời gian đàm thoại lên đến 4,5 giờ với một lần sạc\nPhương thức điều khiển: Cảm biến lực\nChipset: Chip tai nghe H2\nHãng sản xuất: Apple Chính hãng",
+    "warranty": "Liên hệ cửa hàng xác nhận theo sản phẩm",
+    "specification_source": "https://cellphones.com.vn/apple-airpods-4.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.192Z"
+    }
+  },
+  {
+    "sku": "TN003",
+    "brand": "Sony",
+    "description": "Sony WH-1000XM5 phù hợp nghe nhạc và đàm thoại trên thiết bị tương thích.\n\nĐiểm đáng chú ý: kích thước: Dài 27.62 cm - Rộng 21.67 cm - Cao 7.59 cm; trọng lượng: 250 g; công nghệ âm thanh: SENSE ENGINE Bộ xử lý tích hợp V1 DSEE Extreme (Cơ chế tăng cường âm thanh kỹ thuật số) Hi-Res Audio codec SBC.",
+    "specifications": "Kích thước: Dài 27.62 cm - Rộng 21.67 cm - Cao 7.59 cm\nTrọng lượng: 250 g\nCông nghệ âm thanh: SENSE ENGINE Bộ xử lý tích hợp V1 DSEE Extreme (Cơ chế tăng cường âm thanh kỹ thuật số) Hi-Res Audio codec SBC Active Noise Cancelling Chống ồn HD QN1 codec LDAC Ambient Sound codec AAC 360 Reality Audio Adaptiv\nMicro: Có\nCổng kết nối: 3.5mm\nThời lượng sử dụng Pin: Tắt chống ồn ANC: Dùng 40 giờ Bật chống ồn ANC: Dùng 30 giờ\nPhương thức điều khiển: Cảm ứng chạm\nTính năng khác: Tự động dừng nhạc khi bắt đầu trò chuyện Điều khiển bằng giọng nói thông qua Google, Alexa\nHãng sản xuất: Sony",
+    "warranty": "Liên hệ cửa hàng xác nhận theo sản phẩm",
+    "specification_source": "https://cellphones.com.vn/tai-nghe-chup-tai-sony-wh-1000xm5.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.192Z"
+    }
+  },
+  {
+    "sku": "TN004",
+    "brand": "Samsung",
+    "description": "Samsung Galaxy Buds3 Pro phù hợp nghe nhạc và đàm thoại trên thiết bị tương thích.\n\nĐiểm đáng chú ý: kích thước: Tai nghe: 18.1 x 19.8 x 33.2mm Hộp sạc:58.9 x 48.7 x 24.4mm; trọng lượng: Tai nghe: 5.4g Hộp sạc: 46.5g; công nghệ âm thanh: Chống ồn chủ động ANC Âm thanh Hi-Fi 24 bit Âm thanh vòm 360 Âm thanh xung quanh Hệ thống âm thanh kép Hệ thốn.",
+    "specifications": "Kích thước: Tai nghe: 18.1 x 19.8 x 33.2mm Hộp sạc:58.9 x 48.7 x 24.4mm\nTrọng lượng: Tai nghe: 5.4g Hộp sạc: 46.5g\nCông nghệ âm thanh: Chống ồn chủ động ANC Âm thanh Hi-Fi 24 bit Âm thanh vòm 360 Âm thanh xung quanh Hệ thống âm thanh kép Hệ thống loa 2 chiều\nMicro: Có 6 micro\nThời lượng sử dụng Pin: Tai nghe: 7 giờ (Tắt ANC) / 6 giờ (Bật ANC) Hộp sạc: 30 giờ (Tắt ANC) / 26 giờ (Bật ANC)\nPhương thức điều khiển: Cảm ứng chạm Nhấn thanh bar\nTính năng khác: Tự động chuyển đổi kết nối giữa các thiết bị Galaxy Phiên dịch viên hỗ trợ nghe bản dịch trực tiếp Tự động tinh chỉnh ANC Thanh ánh sáng Blade Lights\nHãng sản xuất: Samsung Chính hãng",
+    "warranty": "Liên hệ cửa hàng xác nhận theo sản phẩm",
+    "specification_source": "https://cellphones.com.vn/tai-nghe-samsung-galaxy-buds-3-pro.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.192Z"
+    }
+  },
+  {
+    "sku": "TN005",
+    "brand": "JBL",
+    "description": "JBL Tune 720BT phù hợp nghe nhạc và đàm thoại trên thiết bị tương thích.\n\nĐiểm đáng chú ý: công nghệ âm thanh: JBL Pure Bass; micro: Có (1 micro); cổng kết nối: 3.5mm.",
+    "specifications": "Công nghệ âm thanh: JBL Pure Bass\nMicro: Có (1 micro)\nCổng kết nối: 3.5mm\nThời lượng sử dụng Pin: Thời lương pin lên đến 76 giờ, thoải mái nghe nhạc cả ngày\nPhương thức điều khiển: Nút bấm vật lý\nHãng sản xuất: JBL",
+    "warranty": "Liên hệ cửa hàng xác nhận theo sản phẩm",
+    "specification_source": "https://cellphones.com.vn/tai-nghe-chup-tai-jbl-tune-720bt.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.192Z"
+    }
+  },
+  {
+    "sku": "TN006",
+    "brand": "Soundcore",
+    "description": "Tai nghe chụp tai phù hợp nghe nhạc và làm việc trong môi trường có tiếng ồn. Có các chế độ chống ồn theo bối cảnh sử dụng.\n\nĐiểm đáng chú ý: kiểu tai nghe: Chụp tai không dây; chống ồn: Hybrid ANC; Transport / Outdoor / Indoor; driver: 40 mm.",
+    "specifications": "Kiểu tai nghe: Chụp tai không dây\nChống ồn: Hybrid ANC; Transport / Outdoor / Indoor\nDriver: 40 mm\nKết nối: Bluetooth / AUX\nLưu ý: ANC không hoạt động khi dùng cáp AUX",
+    "warranty": "Liên hệ cửa hàng xác nhận theo sản phẩm",
+    "specification_source": "https://www.soundcore.com/products/a3028011",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.193Z"
+    }
+  },
+  {
+    "sku": "PK001",
+    "brand": "Anker",
+    "description": "Sạc nhanh Anker 65W bổ sung tiện ích cho thiết bị công nghệ trong sử dụng hằng ngày.",
+    "specifications": "Công suất sạc: 65W\nSử dụng tối đa: 1 thiết bị\nCông nghệ/Đạt chứng nhận: IEC 62368-1\nHãng sản xuất: Anker",
+    "warranty": "Liên hệ cửa hàng xác nhận theo sản phẩm",
+    "specification_source": "https://cellphones.com.vn/cu-sac-nhanh-anker-nano-ii-65w-a2663.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.193Z"
+    }
+  },
+  {
+    "sku": "PK002",
+    "brand": "Phụ kiện tương thích",
+    "description": "Cáp USB-C to Lightning 1m bổ sung tiện ích cho thiết bị công nghệ trong sử dụng hằng ngày.",
+    "specifications": "Đầu vào: USB-C\nĐầu ra: Lightning\nChiều dài: 1 m\nChức năng: Sạc và kết nối thiết bị Lightning",
+    "warranty": "Liên hệ cửa hàng xác nhận theo sản phẩm",
+    "specification_source": "https://cellphones.com.vn/cap-usb-c-to-lightning-9fit-1m.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.193Z"
+    }
+  },
+  {
+    "sku": "PK003",
+    "brand": "Apple",
+    "description": "Ốp lưng iPhone 15 Pro Max bổ sung tiện ích cho thiết bị công nghệ trong sử dụng hằng ngày.",
+    "specifications": "Tương thích: iPhone 15 Pro Max\nLoại phụ kiện: Ốp bảo vệ mặt lưng\nThiết kế: Ốp trong\nMục đích: Hạn chế trầy xước khi sử dụng",
+    "warranty": "Liên hệ cửa hàng xác nhận theo sản phẩm",
+    "specification_source": "https://cellphones.com.vn/op-lung-iphone-15-pro-max-raigor.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.193Z"
+    }
+  },
+  {
+    "sku": "PK004",
+    "brand": "Logitech",
+    "description": "Chuột Logitech MX Master 3S bổ sung tiện ích cho thiết bị công nghệ trong sử dụng hằng ngày.\n\nĐiểm đáng chú ý: tương thích: Windows 10/11 trở lên , macOS 10.15 trở lên , Linux , ChromeOS; độ phân giải: 200-8000 DPI; kết nối: Bluetooth USB Receiver.",
+    "specifications": "Tương thích: Windows 10/11 trở lên , macOS 10.15 trở lên , Linux , ChromeOS\nĐộ phân giải: 200-8000 DPI\nKết nối: Bluetooth USB Receiver\nKhoảng cách kết nối (Độ dài dây): 10 m\nĐèn LED: Không\nThời gian dùng: Sử dụng được 70 ngày khi sạc đầy 3 giờ sau khi sạc nhanh 1 phút\nHãng sản xuất: Logitech",
+    "warranty": "Liên hệ cửa hàng xác nhận theo sản phẩm",
+    "specification_source": "https://cellphones.com.vn/chuot-khong-day-logitech-mx-master-3s.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.194Z"
+    }
+  },
+  {
+    "sku": "PK005",
+    "brand": "Keychron",
+    "description": "Bàn phím cơ bố cục gọn, giữ hàng phím chức năng và hỗ trợ chuyển đổi giữa máy Mac và Windows.\n\nĐiểm đáng chú ý: bố cục: 75%, 84 phím; kết nối: Bluetooth 5.1 / cáp USB-C; thiết bị bluetooth: Tối đa 3 thiết bị.",
+    "specifications": "Bố cục: 75%, 84 phím\nKết nối: Bluetooth 5.1 / cáp USB-C\nThiết bị Bluetooth: Tối đa 3 thiết bị\nPin: 4000 mAh\nTương thích: macOS / Windows\nPhiên bản: K2 Version 2; switch và đèn tùy lựa chọn",
+    "warranty": "Liên hệ cửa hàng xác nhận theo sản phẩm",
+    "specification_source": "https://www.keychron.com/products/keychron-k2-wireless-mechanical-keyboard",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.194Z"
+    }
+  },
+  {
+    "sku": "PK006",
+    "brand": "Xiaomi",
+    "description": "Pin dự phòng Xiaomi 20000mAh bổ sung tiện ích cho thiết bị công nghệ trong sử dụng hằng ngày.\n\nĐiểm đáng chú ý: dòng điện vào: Type C 5V-3A, 9V-3A, 12V-3A, 15V-3A, 20V-2.25A; hãng sản xuất: Xiaomi; chất liệu: Nhựa ABS.",
+    "specifications": "Dòng điện vào: Type C 5V-3A, 9V-3A, 12V-3A, 15V-3A, 20V-2.25A\nHãng sản xuất: Xiaomi\nChất liệu: Nhựa ABS\nCông suất đầu ra: 45W (Max)\nCổng sạc ra: 2 x USB-A 1 x Type C\nDung lượng Pin: 20000 mAh\nCông suất: 45W\nTính năng khác: Tự điều chỉnh dòng điện phù hợp sạc cho tất cả thiết bị Sạc nhiều thiết bị cùng lúc",
+    "warranty": "Liên hệ cửa hàng xác nhận theo sản phẩm",
+    "specification_source": "https://cellphones.com.vn/pin-du-phong-xiaomi-20000-gen-3-2019.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.194Z"
+    }
+  },
+  {
+    "sku": "PK007",
+    "brand": "Phụ kiện tương thích",
+    "description": "Giá đỡ laptop nhôm bổ sung tiện ích cho thiết bị công nghệ trong sử dụng hằng ngày.",
+    "specifications": "Chất liệu: Nhôm\nLoại phụ kiện: Giá đỡ laptop\nThiết kế: Khung thoáng\nMục đích: Nâng góc đặt máy, bố trí bàn làm việc",
+    "warranty": "Liên hệ cửa hàng xác nhận theo sản phẩm",
+    "specification_source": "https://cellphones.com.vn/gia-do-laptopmacbook-orico-ma13.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.194Z"
+    }
+  },
+  {
+    "sku": "MT001",
+    "brand": "Apple",
+    "description": "iPad Air M2 11 inch phù hợp đọc tài liệu, học tập và giải trí trên màn hình lớn.\n\nĐiểm đáng chú ý: hệ điều hành khi ra mắt: iPadOS 17; chipset: Apple M2; dung lượng ram: 8 GB.",
+    "specifications": "Hệ điều hành khi ra mắt: iPadOS 17\nChipset: Apple M2\nDung lượng RAM: 8 GB\nBộ nhớ trong: 128 GB\nLoại CPU: CPU 8 lõi với 4 lõi hiệu năng và 4 lõi tiết kiệm điện\nGPU: GPU 10 lõi Neural Engine 16 lõi\nKích thước màn hình: 10.86 inches\nCông nghệ màn hình: Liquid Retina\nĐộ phân giải màn hình: 2360 x 1640  pixel\nTính năng màn hình: Màn hình Multi-Touch với công nghệ LED nền và IPS, mật độ 264 ppi Dải màu rộng (P3) True Tone Công nghệ ép kín\nCamera sau: Camera góc rộng 12MP, khẩu độ ƒ/1.8\nCamera trước: Camera trước Ultra Wide 12MP trên cạnh ngang Khẩu độ ƒ/2.4\nPin: Tích hợp pin sạc Li-Po 28,93 watt‑giờ\nCông nghệ NFC: Không",
+    "warranty": "Liên hệ cửa hàng xác nhận theo sản phẩm",
+    "specification_source": "https://cellphones.com.vn/ipad-air-6-m2-11-inch.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.195Z"
+    }
+  },
+  {
+    "sku": "MT002",
+    "brand": "Apple",
+    "description": "iPad Pro M4 11 inch phù hợp đọc tài liệu, học tập và giải trí trên màn hình lớn.\n\nĐiểm đáng chú ý: hệ điều hành khi ra mắt: iPadOS 17; chipset: Apple M4; dung lượng ram: 8 GB.",
+    "specifications": "Hệ điều hành khi ra mắt: iPadOS 17\nChipset: Apple M4\nDung lượng RAM: 8 GB\nBộ nhớ trong: 256 GB\nLoại CPU: CPU 9 lõi với 3 lõi hiệu năng và 6 lõi tiết kiệm điện\nGPU: Apple GPU 10 nhân\nKích thước màn hình: 11 inches\nCông nghệ màn hình: Ultra Retina XDR\nĐộ phân giải màn hình: 2420x1668 pixel\nTính năng màn hình: Công nghệ ProMotion Độ sáng 1000nits, 264 ppi Tần số quét 120Hz True Tone Công nghệ ép kín\nCamera sau: Camera góc siêu rộng 12MP, ƒ/2.4\nCamera trước: Camera góc rộng: 12MP, ƒ/1.8\nCông nghệ NFC: Không\nThời điểm ra mắt: 05/2024",
+    "warranty": "Liên hệ cửa hàng xác nhận theo sản phẩm",
+    "specification_source": "https://cellphones.com.vn/ipad-pro-m4-11-inch.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.195Z"
+    }
+  },
+  {
+    "sku": "MT003",
+    "brand": "Samsung",
+    "description": "Samsung Galaxy Tab S9 phù hợp đọc tài liệu, học tập và giải trí trên màn hình lớn.\n\nĐiểm đáng chú ý: hệ điều hành khi ra mắt: Android 13; chipset: Snapdragon 8 Gen 2; dung lượng ram: 8 GB.",
+    "specifications": "Hệ điều hành khi ra mắt: Android 13\nChipset: Snapdragon 8 Gen 2\nDung lượng RAM: 8 GB\nBộ nhớ trong: 128 GB\nLoại CPU: 8 nhân 3.36 GHz, 2.8GHz, 2GHz\nGPU: Adreno 740\nKích thước màn hình: 11 inches\nCông nghệ màn hình: Dynamic AMOLED 2X\nĐộ phân giải màn hình: 2560 x 1600 pixels (2K)\nTính năng màn hình: Tần số quét 120 Hz, Giảm ánh sáng xanh Eye Care,  HDR10+, dải màu rộng với trên 120% Độ sáng tối đa 750nits Vision Booster\nCamera sau: 13 MP\nCamera trước: 12 MP\nPin: 8,400mAh\nHỗ trợ mạng: 5G\nThẻ SIM: 2 SIM (nano‑SIM và eSIM)\nCông nghệ NFC: Không\nThời điểm ra mắt: 07/2023",
+    "warranty": "Liên hệ cửa hàng xác nhận theo sản phẩm",
+    "specification_source": "https://cellphones.com.vn/samsung-galaxy-tab-s9.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.195Z"
+    }
+  },
+  {
+    "sku": "MT004",
+    "brand": "Xiaomi",
+    "description": "Xiaomi Pad 6 phù hợp đọc tài liệu, học tập và giải trí trên màn hình lớn.\n\nĐiểm đáng chú ý: hệ điều hành khi ra mắt: Android 13; chipset: Qualcomm Snapdragon 870 5G (7 nm); dung lượng ram: 8 GB.",
+    "specifications": "Hệ điều hành khi ra mắt: Android 13\nChipset: Qualcomm Snapdragon 870 5G (7 nm)\nDung lượng RAM: 8 GB\nBộ nhớ trong: 128 GB\nLoại CPU: 1x3.2 GHz Kryo 585 & 3x2.42 GHz Kryo 585 & 4x1.80 GHz Kryo 585\nGPU: Adreno 650\nKích thước màn hình: 11 inches\nCông nghệ màn hình: IPS LCD\nĐộ phân giải màn hình: 2880 x 1800 pixels\nTính năng màn hình: 1 tỷ màu, tần số quét 144Hz, HDR10, Dolby Vision, 550 nits, 309 ppi\nCamera sau: 13 MP, f/2.2, PDAF\nCamera trước: 8 MP, f/2.2, 1/4\", 1.12µm\nPin: 8840 mAh\nCông nghệ NFC: Không\nThời điểm ra mắt: 2023",
+    "warranty": "Liên hệ cửa hàng xác nhận theo sản phẩm",
+    "specification_source": "https://cellphones.com.vn/xiaomi-mi-pad-6.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.195Z"
+    }
+  },
+  {
+    "sku": "WEB0079",
+    "brand": "ASUS",
+    "description": "Zenbook Pro Dual Screen có thiết kế hai màn hình, thuận tiện bố trí công cụ sáng tạo và nội dung làm việc đồng thời. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: dòng máy: Zenbook Pro Dual Screen; thiết kế: Hai màn hình; loại thiết bị: Laptop.",
+    "specifications": "Dòng máy: Zenbook Pro Dual Screen\nThiết kế: Hai màn hình\nLoại thiết bị: Laptop\nMục đích: Đa nhiệm, sáng tạo nội dung\nCấu hình: CPU / RAM / SSD phụ thuộc mã máy; xác nhận trước khi mua",
+    "warranty": "Xác nhận với cửa hàng",
+    "specification_source": "https://dummyjson.com/products/79",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.196Z"
+    }
+  },
+  {
+    "sku": "WEB0080",
+    "brand": "Huawei",
+    "description": "MateBook X Pro là laptop mỏng với màn hình cảm ứng độ phân giải cao, phù hợp người cần máy tính làm việc di động. Giá và tồn kho là dữ liệu minh họa cho đồ án.",
+    "specifications": "Dòng máy: MateBook X Pro\nMàn hình: Cảm ứng, độ phân giải cao\nKiểu máy: Laptop mỏng\nCấu hình: Phụ thuộc năm sản xuất và mã máy; xác nhận CPU / RAM / SSD",
+    "warranty": "Xác nhận với cửa hàng",
+    "specification_source": "https://dummyjson.com/products/80",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.196Z"
+    }
+  },
+  {
+    "sku": "WEB0081",
+    "brand": "Lenovo",
+    "description": "Yoga 920 có thiết kế chuyển đổi giữa laptop và máy tính bảng để linh hoạt làm việc, xem nội dung hoặc thao tác cảm ứng. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: dòng máy: Yoga 920; thiết kế: Laptop 2 trong 1; bản lề: Xoay chuyển đổi chế độ.",
+    "specifications": "Dòng máy: Yoga 920\nThiết kế: Laptop 2 trong 1\nBản lề: Xoay chuyển đổi chế độ\nChế độ dùng: Laptop / máy tính bảng\nCấu hình: CPU / RAM / SSD tùy phiên bản",
+    "warranty": "Xác nhận với cửa hàng",
+    "specification_source": "https://dummyjson.com/products/81",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.196Z"
+    }
+  },
+  {
+    "sku": "WEB0082",
+    "brand": "Dell",
+    "description": "XPS 13 9300 có màn hình InfinityEdge viền mỏng trong thân máy nhỏ gọn, phù hợp mang theo để làm việc và giải trí. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: model: XPS 13 9300; màn hình: InfinityEdge; loại thiết bị: Laptop.",
+    "specifications": "Model: XPS 13 9300\nMàn hình: InfinityEdge\nLoại thiết bị: Laptop\nCấu hình: CPU / RAM / SSD và cảm ứng tùy phiên bản\nLoại card đồ họa: Intel UHD G1\nDung lượng RAM: 8GB\nLoại RAM: 8GB LPDDR4X bus 3733MHz (Nâng cấp tối đa 8GB)\nỔ cứng: SSD 256GB M.2 1\nHệ điều hành khi ra mắt: Windows 10\nLoại CPU: Intel Core i5 1035G1, 4 nhân, 8 luồng\nKích thước màn hình: 13 inches\nĐộ phân giải màn hình: 1920 x 1200 pixels (FullHD+)\nPin: 51WHr\nCông nghệ màn hình: Độ phủ màu 100% sRGB Tần số quét 60 Hz\nCổng giao tiếp: 2x Type-C 1x Thunderbolt 1x Khe cắm thẻ nhớ MicroSD",
+    "warranty": "Xác nhận với cửa hàng",
+    "specification_source": "https://cellphones.com.vn/laptop-dell-xps-13-9300.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.208Z"
+    }
+  },
+  {
+    "sku": "WEB0099",
+    "brand": "Amazon",
+    "description": "Echo Plus là loa thông minh có Alexa, dùng điều khiển bằng giọng nói và kết nối các thiết bị nhà thông minh tương thích. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: dòng loa: Echo Plus; trợ lý giọng nói: Alexa; chức năng: Phát âm thanh, điều khiển nhà thông minh.",
+    "specifications": "Dòng loa: Echo Plus\nTrợ lý giọng nói: Alexa\nChức năng: Phát âm thanh, điều khiển nhà thông minh\nLoại thiết bị: Loa thông minh\nLưu ý: Tính năng phụ thuộc dịch vụ và khu vực",
+    "warranty": "Xác nhận với cửa hàng",
+    "specification_source": "https://dummyjson.com/products/99",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.209Z"
+    }
+  },
+  {
+    "sku": "WEB0100",
+    "brand": "Apple",
+    "description": "AirPods là tai nghe không dây hỗ trợ ghép đôi thuận tiện và Siri, phù hợp nghe nhạc và sử dụng khi di chuyển. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: dòng sản phẩm: AirPods; kiểu tai nghe: Không dây; trợ lý: Siri.",
+    "specifications": "Dòng sản phẩm: AirPods\nKiểu tai nghe: Không dây\nTrợ lý: Siri\nGhép đôi: Không dây với thiết bị tương thích\nThế hệ: Chưa chỉ định trong dữ liệu mẫu; cần xác nhận",
+    "warranty": "Xác nhận với cửa hàng",
+    "specification_source": "https://dummyjson.com/products/100",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.209Z"
+    }
+  },
+  {
+    "sku": "WEB0101",
+    "brand": "Apple",
+    "description": "AirPods Max kết hợp thiết kế chụp tai với chống ồn chủ động và cân bằng âm thanh thích ứng để nghe nhạc tập trung hơn. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: kiểu tai nghe: Chụp tai; màu sắc: Silver / bạc; chống ồn: Chủ động ANC.",
+    "specifications": "Kiểu tai nghe: Chụp tai\nMàu sắc: Silver / bạc\nChống ồn: Chủ động ANC\nÂm thanh: Adaptive EQ\nCổng sạc: Tùy phiên bản Lightning / USB-C; xác nhận trước khi mua",
+    "warranty": "Xác nhận với cửa hàng",
+    "specification_source": "https://dummyjson.com/products/101",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.209Z"
+    }
+  },
+  {
+    "sku": "WEB0103",
+    "brand": "Apple",
+    "description": "HomePod mini là loa thông minh nhỏ gọn dành cho hệ sinh thái Apple, phù hợp bổ sung âm thanh cho bàn làm việc hoặc phòng sinh hoạt. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: dòng sản phẩm: HomePod mini; loại thiết bị: Loa thông minh; màu trong dữ liệu: Cosmic Grey.",
+    "specifications": "Dòng sản phẩm: HomePod mini\nLoại thiết bị: Loa thông minh\nMàu trong dữ liệu: Cosmic Grey\nHệ sinh thái: Apple\nỨng dụng: Nghe nhạc và nhà thông minh tương thích\nChipset: Apple S5\nHãng sản xuất: Apple Chính hãng\nTính năng khác: - Điều khiển chạm cảm ứng - Tính năng Intercom - Điều khiển bằng Siri - Điều khiển hệ thống smarthome Apple HomeKit - Phát nhạc từ nhiều nền tảng như Pandora, Amazon Music và iHeartRadio - Âm thanh đa phòng với AirPlay 2",
+    "warranty": "Xác nhận với cửa hàng",
+    "specification_source": "https://cellphones.com.vn/loa-bluetooth-apple-homepod-mini-27405.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.222Z"
+    }
+  },
+  {
+    "sku": "WEB0104",
+    "brand": "Apple",
+    "description": "Bộ sạc dành cho iPhone hỗ trợ nạp năng lượng hằng ngày. Cần chọn đúng cáp, cổng kết nối và công suất cho thiết bị. Giá và tồn kho là dữ liệu minh họa cho đồ án.",
+    "specifications": "Loại phụ kiện: Bộ sạc iPhone\nHãng: Apple\nThiết bị sử dụng: iPhone tương thích\nCông suất và cổng: Dữ liệu mẫu chưa chỉ định model; xác nhận khi mua",
+    "warranty": "Xác nhận với cửa hàng",
+    "specification_source": "https://dummyjson.com/products/104",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.223Z"
+    }
+  },
+  {
+    "sku": "WEB0105",
+    "brand": "Apple",
+    "description": "MagSafe Battery Pack gắn từ tính vào iPhone tương thích để bổ sung năng lượng khi di chuyển, hạn chế phải cầm thêm dây sạc. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: dòng sản phẩm: MagSafe Battery Pack; loại phụ kiện: Pin sạc gắn từ tính; kết nối: MagSafe.",
+    "specifications": "Dòng sản phẩm: MagSafe Battery Pack\nLoại phụ kiện: Pin sạc gắn từ tính\nKết nối: MagSafe\nTương thích: iPhone hỗ trợ MagSafe\nCách sử dụng: Gắn vào mặt lưng thiết bị tương thích",
+    "warranty": "Xác nhận với cửa hàng",
+    "specification_source": "https://dummyjson.com/products/105",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.223Z"
+    }
+  },
+  {
+    "sku": "WEB0106",
+    "brand": "Apple",
+    "description": "Apple Watch Series 4 hỗ trợ theo dõi nhịp tim và hoạt động thể chất, hiển thị thông tin trên màn hình Retina. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: dòng sản phẩm: Apple Watch Series 4; màu sắc: Gold / vàng; màn hình: Retina.",
+    "specifications": "Dòng sản phẩm: Apple Watch Series 4\nMàu sắc: Gold / vàng\nMàn hình: Retina\nTheo dõi sức khỏe: Nhịp tim, hoạt động thể chất\nPhiên bản: Kích thước và GPS / Cellular cần xác nhận",
+    "warranty": "Xác nhận với cửa hàng",
+    "specification_source": "https://dummyjson.com/products/106",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.223Z"
+    }
+  },
+  {
+    "sku": "WEB0107",
+    "brand": "Beats",
+    "description": "Beats Flex là tai nghe không dây có hai bên tai hút nam châm, thích hợp nghe nhạc trong sinh hoạt và khi di chuyển. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: kiểu tai nghe: Không dây dạng dây nối; thiết kế: Tai nghe nam châm; pin: Tối đa 12 giờ theo thông tin sản phẩm.",
+    "specifications": "Kiểu tai nghe: Không dây dạng dây nối\nThiết kế: Tai nghe nam châm\nPin: Tối đa 12 giờ theo thông tin sản phẩm\nDòng sản phẩm: Beats Flex\nTính năng khác: - Micro tích hợp với tính năng giảm gió - Chia sẻ không dây - Tính năng Tự động phát/Tạm dừng\nChipset: Apple W1\nHãng sản xuất: Beats by Dr. Dre",
+    "warranty": "Xác nhận với cửa hàng",
+    "specification_source": "https://cellphones.com.vn/tai-nghe-bluetooth-beats-flex.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.234Z"
+    }
+  },
+  {
+    "sku": "WEB0108",
+    "brand": "Apple",
+    "description": "Ốp silicone màu Plum bảo vệ iPhone 12 và hỗ trợ gắn phụ kiện MagSafe thuận tiện. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: tương thích: iPhone 12; chất liệu: Silicone; màu sắc: Plum.",
+    "specifications": "Tương thích: iPhone 12\nChất liệu: Silicone\nMàu sắc: Plum\nKết nối phụ kiện: MagSafe\nLoại phụ kiện: Ốp bảo vệ",
+    "warranty": "Xác nhận với cửa hàng",
+    "specification_source": "https://dummyjson.com/products/108",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.235Z"
+    }
+  },
+  {
+    "sku": "WEB0123",
+    "brand": "Apple",
+    "description": "iPhone 13 Pro chú trọng khả năng chụp ảnh, xử lý ứng dụng và chất lượng hiển thị cho nhu cầu sử dụng hằng ngày. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: dòng máy: iPhone 13 Pro; hệ điều hành: iOS; loại thiết bị: Điện thoại thông minh.",
+    "specifications": "Dòng máy: iPhone 13 Pro\nHệ điều hành: iOS\nLoại thiết bị: Điện thoại thông minh\nDung lượng: Tùy phiên bản; xác nhận khi mua\nHệ điều hành khi ra mắt: iOS15\nChipset: Apple A15 Bionic 6 nhân\nDung lượng RAM: 6 GB\nBộ nhớ trong: 128 GB\nLoại CPU: 3.22 GHz\nGPU: GPU 4 nhân\nKích thước màn hình: 6.1 inches\nCông nghệ màn hình: Super Retina XDR OLED\nĐộ phân giải màn hình: 1170 x 2532 pixels\nTính năng màn hình: Tần số quét 120Hz, 1200 nits, Super Retina XDR với ProMotion 6.1‑inch,  OLED, 460 pp, HDR display, True Tone, Wide color (P3), Haptic Touch\nCamera sau: Camera góc rộng: 12MP, ƒ/1.5 Camera góc siêu rộng: 12MP, ƒ/1.8 Camera tele : 12MP, /2.8\nCamera trước: 12MP, ƒ/2.2\nPin: 3,095mAh\nHỗ trợ mạng: 5G\nThẻ SIM: 2 SIM (nano‑SIM và eSIM)\nCông nghệ NFC: Có\nThời điểm ra mắt: 09/2021",
+    "warranty": "Xác nhận với cửa hàng",
+    "specification_source": "https://cellphones.com.vn/iphone-13-pro.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.245Z"
+    }
+  },
+  {
+    "sku": "WEB0124",
+    "brand": "Apple",
+    "description": "iPhone X sử dụng màn hình OLED tràn cạnh và nhận diện khuôn mặt Face ID, phù hợp người dùng hệ sinh thái Apple. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: dòng máy: iPhone X; màn hình: OLED; bảo mật: Face ID.",
+    "specifications": "Dòng máy: iPhone X\nMàn hình: OLED\nBảo mật: Face ID\nHệ điều hành: iOS\nDung lượng: Tùy phiên bản\nHệ điều hành khi ra mắt: 11\nChipset: Apple A11 Bionic APL1W72\nBộ nhớ trong: 64 GB\nLoại CPU: 2x 2.39 GHz Monsoon & 4x 2.39 GHz Mistral\nGPU: Apple GPU (3 lõi đồ họa)\nKích thước màn hình: 5.8 inches\nĐộ phân giải màn hình: 1125 x 2436 pixels\nCamera sau: 12 MP (f/1.8, 28mm) + 12 MP (f/2.4, 52mm), tự động lấy nét nhận diện theo giai đoạn, 2x zoom quang học, OIS, 4 LED flash (2 tone)\nCamera trước: 7 MP (f/2.2, 32mm), 1080p@30fps, 720p@240fps, nhận diện khuôn mặt, HDR\nPin: Li-ion 2716 mAh\nThẻ SIM: Nano-SIM\nCông nghệ màn hình: Cảm ứng điện dung OLED, 16 triệu màu\nCảm biến: Nhận diện khuôn mặt, gia tốc, la bàn, khoảng cách, con quay quy hồi, phong vũ biểu",
+    "warranty": "Xác nhận với cửa hàng",
+    "specification_source": "https://cellphones.com.vn/apple-iphone-x-64-gb-chinh-hang.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.259Z"
+    }
+  },
+  {
+    "sku": "WEB0125",
+    "brand": "OPPO",
+    "description": "OPPO A57 hướng đến nhu cầu liên lạc, sử dụng ứng dụng và giải trí hằng ngày với thiết kế điện thoại dễ sử dụng. Giá và tồn kho là dữ liệu minh họa cho đồ án.",
+    "specifications": "Dòng máy: A57\nHệ điều hành: Android / ColorOS\nLoại thiết bị: Điện thoại thông minh\nPhiên bản: Tên A57 có nhiều đời; năm máy, RAM và bộ nhớ cần xác nhận",
+    "warranty": "Xác nhận với cửa hàng",
+    "specification_source": "https://dummyjson.com/products/125",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.259Z"
+    }
+  },
+  {
+    "sku": "WEB0126",
+    "brand": "OPPO",
+    "description": "OPPO F19 Pro Plus chú trọng tính năng chụp ảnh và hiệu năng sử dụng ứng dụng trong một thiết bị di động. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: dòng máy: F19 Pro Plus; hệ điều hành: Android / ColorOS; loại thiết bị: Điện thoại thông minh.",
+    "specifications": "Dòng máy: F19 Pro Plus\nHệ điều hành: Android / ColorOS\nLoại thiết bị: Điện thoại thông minh\nCấu hình: RAM và bộ nhớ tùy phiên bản\nCông nghệ NFC: Không",
+    "warranty": "Xác nhận với cửa hàng",
+    "specification_source": "https://cellphones.com.vn/oppo-f19-pro-plus.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.269Z"
+    }
+  },
+  {
+    "sku": "WEB0128",
+    "brand": "realme",
+    "description": "realme C35 phục vụ các nhu cầu liên lạc, học tập và giải trí cơ bản với giao diện điện thoại dễ làm quen. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: dòng máy: C35; hệ điều hành: Android; loại thiết bị: Điện thoại thông minh.",
+    "specifications": "Dòng máy: C35\nHệ điều hành: Android\nLoại thiết bị: Điện thoại thông minh\nCấu hình: RAM và bộ nhớ tùy phiên bản\nHệ điều hành khi ra mắt: Android 11\nChipset: Unisoc T616 8 nhân\nDung lượng RAM: 4 GB\nBộ nhớ trong: 64 GB\nLoại CPU: 2.0 GHz\nGPU: Mali-G57\nKích thước màn hình: 6.6 inches\nCông nghệ màn hình: IPS LCD\nĐộ phân giải màn hình: 1080 x 2408 pixels\nTính năng màn hình: Tần số quét 60 Hz, Kính cường lực Panda\nCamera sau: Chính 50 MP & Phụ 2 MP, 0.3 MP\nCamera trước: 8MP\nPin: 5000mAh\nHỗ trợ mạng: 4G\nThẻ SIM: 2 SIM (Nano-SIM)\nCông nghệ NFC: Không\nThời điểm ra mắt: 04/2022",
+    "warranty": "Xác nhận với cửa hàng",
+    "specification_source": "https://cellphones.com.vn/realme-c35.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.280Z"
+    }
+  },
+  {
+    "sku": "WEB0131",
+    "brand": "Samsung",
+    "description": "Galaxy S7 kết hợp màn hình độ phân giải cao và camera trong thiết kế điện thoại nhỏ gọn cho các tác vụ hằng ngày. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: dòng máy: Galaxy S7; hệ điều hành: Android; loại thiết bị: Điện thoại thông minh.",
+    "specifications": "Dòng máy: Galaxy S7\nHệ điều hành: Android\nLoại thiết bị: Điện thoại thông minh\nCấu hình: Chip và bộ nhớ tùy thị trường\nMàn hình: 5,1 inch Quad HD Super AMOLED\nCamera sau: 12 MP Dual Pixel, OIS, f/1.7\nCamera trước: 5 MP, f/1.7\nRAM: 4 GB\nPin: 3000 mAh",
+    "warranty": "Xác nhận với cửa hàng",
+    "specification_source": "https://news.samsung.com/us/samsung-introduces-galaxy-s7-galaxy-s7-edge-center-new-mobile-world/",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.291Z"
+    }
+  },
+  {
+    "sku": "WEB0132",
+    "brand": "Samsung",
+    "description": "Galaxy S8 có màn hình Infinity Display, phù hợp xem nội dung, chụp ảnh và sử dụng các ứng dụng Android. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: dòng máy: Galaxy S8; màn hình: 5,8 inch Quad HD+ Super AMOLED; hệ điều hành: Android.",
+    "specifications": "Dòng máy: Galaxy S8\nMàn hình: 5,8 inch Quad HD+ Super AMOLED\nHệ điều hành: Android\nCấu hình: Chip và bộ nhớ tùy thị trường\nPin: 3000 mAh\nSạc: Sạc nhanh thích ứng, sạc không dây\nCổng tai nghe: 3,5 mm\nRAM: 4 GB",
+    "warranty": "Xác nhận với cửa hàng",
+    "specification_source": "https://image-us.samsung.com/SamsungUS/HHPGALAXYS8S8UNLOCKEDDSHTJUN17TFinal61817.pdf",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.301Z"
+    }
+  },
+  {
+    "sku": "WEB0133",
+    "brand": "Samsung",
+    "description": "Galaxy S10 sử dụng màn hình Dynamic AMOLED và hệ thống camera đa dụng để xem nội dung và ghi lại hình ảnh hằng ngày. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: dòng máy: Galaxy S10; màn hình: 6,1 inch Quad HD+ Dynamic AMOLED; hệ điều hành: Android.",
+    "specifications": "Dòng máy: Galaxy S10\nMàn hình: 6,1 inch Quad HD+ Dynamic AMOLED\nHệ điều hành: Android\nCấu hình: Chip và bộ nhớ tùy thị trường\nĐộ phân giải: 3040 × 1440\nPin: 3400 mAh\nCamera sau: Góc rộng, góc siêu rộng, tele\nBảo mật: Vân tay siêu âm",
+    "warranty": "Xác nhận với cửa hàng",
+    "specification_source": "https://www.samsung.com/sg/support/mobile-devices/key-differences-between-the-galaxy-s10-phones/",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.311Z"
+    }
+  },
+  {
+    "sku": "WEB0159",
+    "brand": "Apple",
+    "description": "iPad mini 2021 có thiết kế máy tính bảng gọn với màn hình Retina, thuận tiện đọc tài liệu, học tập và giải trí khi di chuyển. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: dòng máy: iPad mini 2021; màu sắc: Starlight; màn hình: Retina.",
+    "specifications": "Dòng máy: iPad mini 2021\nMàu sắc: Starlight\nMàn hình: Retina\nBộ xử lý: Apple A-series\nPhiên bản: Dung lượng và Wi-Fi / Cellular cần xác nhận\nHệ điều hành khi ra mắt: iPadOS 15\nChipset: Apple A15 Bionic 6 nhân\nDung lượng RAM: 4 GB\nBộ nhớ trong: 64 GB\nLoại CPU: 2.93 GHz\nGPU: Apple GPU 5 nhân\nKích thước màn hình: 8.3 inches\nCông nghệ màn hình: Mini LED\nĐộ phân giải màn hình: 2266 x 1488 pixels\nTính năng màn hình: Độ phủ màu: DCP-P3 Độ sáng 500 nits Công nghệ True Tone Lớp phủ màn hình chống lóa\nCamera sau: 12MP khẩu độ f/1.8\nCamera trước: 12MP góc rộng\nPin: 19.3 Wh (~ 5175 mAh)\nThời điểm ra mắt: 11/2021",
+    "warranty": "Xác nhận với cửa hàng",
+    "specification_source": "https://cellphones.com.vn/ipad-mini-6.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.324Z"
+    }
+  },
+  {
+    "sku": "WEB0160",
+    "brand": "Samsung",
+    "description": "Galaxy Tab S8 Plus có màn hình AMOLED lớn và hỗ trợ S Pen, thích hợp ghi chú, học tập và giải trí. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: dòng máy: Galaxy Tab S8 Plus; màu sắc: Grey / xám; màn hình: AMOLED.",
+    "specifications": "Dòng máy: Galaxy Tab S8 Plus\nMàu sắc: Grey / xám\nMàn hình: AMOLED\nBút cảm ứng: Hỗ trợ S Pen\nHệ điều hành: Android\nPhiên bản: Dung lượng và kết nối di động cần xác nhận\nKích thước màn hình: 12.4 inches\nCông nghệ màn hình: Super AMOLED\nCamera sau: 13MP + 6MP\nCamera trước: 12MP\nChipset: Snapdragon 8 Gen 1 8 nhân\nDung lượng RAM: 8 GB\nBộ nhớ trong: 128 GB\nPin: 10090 mAh\nThẻ SIM: Nano-SIM\nĐộ phân giải màn hình: 1752 x 2800 pixel\nTính năng màn hình: Tần số quét 120Hz\nLoại CPU: 1 nhân 2.99 GHz, 3 nhân 2.4 GHz & 4 nhân 1.7 GHz",
+    "warranty": "Xác nhận với cửa hàng",
+    "specification_source": "https://cellphones.com.vn/samsung-galaxy-tab-s8-plus.html",
+    "content_updated_at": {
+      "$date": "2026-12-09T15:53:35.336Z"
+    }
+  }
+]

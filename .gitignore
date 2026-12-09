@@ -1,0 +1,17 @@
+# Private configuration and generated data
+**/.env
+**/venv/
+**/__pycache__/
+**/*.py[cod]
+**/.deepface/
+**/.vscode/
+**/chroma_db/
+**/data/
+**/exports/
+**/node_modules/
+**/*.log
+**/*.part
+**/~$*
+
+# Reports contain student names and IDs
+*.docx
