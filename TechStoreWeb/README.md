@@ -81,6 +81,8 @@ QR demo trên website được xác nhận mô phỏng thủ công. Vận chuy�
 
 Đã bổ sung ảnh sản phẩm thật cho 31 sản phẩm cũ và thêm 23 sản phẩm mẫu: tổng cộng 54 sản phẩm, 110 ảnh. Ảnh lưu tại `DACN123/assets/images/catalog`; nguồn được ghi trong `tools/image-sources.json`, `tools/new-products-manifest.json` và trường dữ liệu sản phẩm. Giá/tồn kho của 23 sản phẩm mới là dữ liệu minh họa cho đồ án, không phải giá thị trường đã xác minh.
 
+Trên bản cài mới, chạy `python DACN123/seed_data.py --force` từ thư mục gốc repo để nhập toàn bộ 54 sản phẩm, ảnh, nội dung chi tiết, chương trình ưu đãi và đánh giá. Seed kiểm tra đủ ảnh và manifest trước khi thay thế dữ liệu; không cần chạy các script bên dưới. Chỉ dùng `--force` với database phát triển hoặc database mới.
+
 Ba chương trình mẫu giảm 10% tai nghe, 12% phụ kiện và 5% laptop có hiệu lực 30 ngày kể từ khi nhập. Có thể chỉnh hoặc tắt trong app. Script `tools/expand_catalog.py --apply` thêm theo SKU, tránh trùng và sao lưu sản phẩm/danh mục/khuyến mãi trước khi ghi vào `DACN123/data/backups`.
 
 Bộ kiểm thử hiện có 23 trường hợp, gồm giá khuyến mãi, hạn hiệu lực, giá lưu trên đơn, lịch sử vận chuyển và giới hạn dữ liệu gửi chatbot. Kiểm tra bổ sung đã mở được form khuyến mãi và hàng chờ vận chuyển bằng Tkinter với database giả lập.

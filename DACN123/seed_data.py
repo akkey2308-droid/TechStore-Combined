@@ -1,11 +1,13 @@
-"""Tao du lieu mau: danh muc, san pham, va vai don hang cu.
+"""Khoi tao du lieu TechStore tren database phat trien.
 
-Chay:  python seed_data.py --force
-Demo voi database rong trong rat te, luon chay file nay truoc khi bao ve.
+Chay: python seed_data.py --force
+Anh va noi dung san pham duoc doc tu hai thu muc trong repo, khong can tai mang.
 """
+import json
 import random
 import sys
 from datetime import datetime, timedelta
+from pathlib import Path
 
 from app.database.connection import get_db, check_connection, ensure_indexes
 from app.services.auth_service import ensure_default_users
@@ -85,6 +87,59 @@ SUPPLIERS = [
      "10 Phạm Văn Bạch, Cầu Giấy, Hà Nội"),
 ]
 
+APP_DIR = Path(__file__).resolve().parent
+TOOLS_DIR = APP_DIR.parent / "TechStoreWeb" / "tools"
+REVIEW_NAMES = ("Minh Anh", "Hoàng Nam", "Thu Hà")
+REVIEW_COMMENTS = (
+    "Thông tin sản phẩm trình bày rõ ràng, dễ đối chiếu trước khi lựa chọn.",
+    "Thiết kế phù hợp với nhu cầu của mình. Mong cửa hàng bổ sung thêm lựa chọn màu sắc.",
+    "Mức giá và thông số được thể hiện đầy đủ, thuận tiện so sánh với các sản phẩm cùng loại.",
+)
+
+
+def load_catalog_fixtures():
+    """Kiem tra bo du lieu va tat ca anh truoc khi dung vao database."""
+    def read(name):
+        return json.loads((TOOLS_DIR / name).read_text(encoding="utf-8"))
+
+    old_images = read("image-sources.json")
+    new_products = read("new-products-manifest.json")
+    content = read("content-manifest.json")
+
+    def by_sku(rows, label):
+        result = {row["sku"]: row for row in rows}
+        if len(result) != len(rows):
+            raise ValueError(f"Trung SKU trong {label}")
+        return result
+
+    old_images = by_sku(old_images, "image-sources.json")
+    new_products = by_sku(new_products, "new-products-manifest.json")
+    content = by_sku(content, "content-manifest.json")
+    legacy_skus = {row[0] for row in PRODUCTS}
+    all_skus = legacy_skus | new_products.keys()
+    if (legacy_skus != old_images.keys() or
+            legacy_skus & new_products.keys() or all_skus != content.keys()):
+        raise ValueError("SKU giua seed va cac manifest san pham/anh/noi dung khong khop")
+
+    image_root = (APP_DIR / "assets" / "images").resolve()
+    image_count = 0
+    for sku in sorted(all_skus):
+        paths = (old_images[sku].get("paths") or [old_images[sku]["path"]]
+                 if sku in legacy_skus else new_products[sku]["image_path"])
+        if isinstance(paths, str):
+            paths = [paths]
+        if not paths:
+            raise ValueError(f"San pham {sku} chua co anh")
+        for rel in paths:
+            image = (APP_DIR / rel).resolve()
+            if not image.is_relative_to(image_root) or not image.is_file() or image.stat().st_size == 0:
+                raise FileNotFoundError(f"Anh thieu/khong hop le cho {sku}: {rel}")
+            image_count += 1
+        details = content[sku]
+        if not details.get("description") or not details.get("specifications"):
+            raise ValueError(f"San pham {sku} thieu mo ta hoac thong so")
+    return old_images, new_products, content, image_count
+
 
 def seed(force: bool = False):
     if not force:
@@ -92,6 +147,9 @@ def seed(force: bool = False):
         print("Chi dung database phat trien va chay lai voi: "
               "python seed_data.py --force")
         return
+
+    # Dung ngay neu ban clone thieu manifest/anh; tuyet doi khong xoa du lieu cu.
+    old_images, new_products, content, image_count = load_catalog_fixtures()
 
     ok, message = check_connection()
     if not ok:
@@ -108,6 +166,8 @@ def seed(force: bool = False):
     db.suppliers.delete_many({})
     db.purchases.delete_many({})
     db.audit_logs.delete_many({})
+    db.reviews.delete_many({})
+    db.promotions.delete_many({})
     # bo dem ma don phai xoa cung, neu khong ma don moi se nhay so
     db.counters.delete_many({})
     # KHONG xoa users: mat tai khoan admin sau moi lan seed thi rat phien
@@ -132,6 +192,8 @@ def seed(force: bool = False):
     for sku, name, category, price, stock, min_stock in PRODUCTS:
         # gia von ~72% gia ban (bien thien nhe) de demo the "Loi nhuan"
         cost = round(price * random.uniform(0.65, 0.78), -3)
+        image = old_images[sku]
+        paths = image.get("paths") or [image["path"]]
         docs.append({
             "sku": sku,
             "name": name,
@@ -142,15 +204,53 @@ def seed(force: bool = False):
             "favorite": sku in FAVORITE_SKUS,
             "stock": stock,
             "min_stock": min_stock,
-            "description": "",
-            "image_path": "",
+            "image_path": paths,
+            "image_sources": image.get("source_images") or [image["source_image"]],
+            "image_source_page": image["source_page"],
+            "online_enabled": True,
+            "featured": sku in FAVORITE_SKUS,
             "is_active": True,
             "created_at": now,
             "label": "",
+            **{k: v for k, v in content[sku].items()
+               if k not in ("sku", "content_updated_at")},
+        })
+    for sku, item in new_products.items():
+        docs.append({
+            **item,
+            "name_search": search_key(item["name"]),
+            "is_active": True,
+            "favorite": False,
+            "created_at": now,
+            "label": "",
+            **{k: v for k, v in content[sku].items()
+               if k not in ("sku", "content_updated_at")},
         })
     db.products.insert_many(docs)
 
     products = list(db.products.find({"is_active": True}))
+
+    print("Tạo chương trình ưu đãi và đánh giá sản phẩm...")
+    db.promotions.insert_many([
+        {"title": title, "kind": "percent", "value": value, "category": category,
+         "product_ids": [], "starts_at": now - timedelta(minutes=1),
+         "ends_at": now + timedelta(days=30), "enabled": True,
+         "seed_key": key, "sample_data": True,
+         "created_at": now, "updated_at": now}
+        for key, title, category, value in (
+            ("demo-audio", "Ưu đãi âm thanh tháng 12", "Tai nghe", 10),
+            ("demo-accessories", "Phụ kiện giá tốt", "Phụ kiện", 12),
+            ("demo-laptop", "Nâng cấp góc làm việc", "Laptop", 5),
+        )
+    ])
+    db.reviews.insert_many([
+        {"product_id": product["_id"], "seed_key": f"{product['sku']}-seed-{i}",
+         "name": REVIEW_NAMES[i], "rating": (5, 4, 4)[i],
+         "comment": REVIEW_COMMENTS[i], "sample_data": True,
+         "verified_purchase": False, "hidden": False,
+         "created_at": now - timedelta(days=i + 1)}
+        for product in products for i in range(3)
+    ])
 
     print("Tạo phiếu nhập hàng mẫu...")
     purchases = []
@@ -270,9 +370,11 @@ def seed(force: bool = False):
     ensure_default_users()
 
     print()
-    print(f"Xong. {len(CATEGORIES)} danh mục, {len(PRODUCTS)} sản phẩm, "
+    print(f"Xong. {len(CATEGORIES)} danh mục, {len(products)} sản phẩm, {image_count} ảnh, "
           f"{len(orders)} đơn hàng, {db.customers.count_documents({})} khách hàng, "
           f"{len(suppliers)} nhà cung cấp, {len(purchases)} phiếu nhập.")
+    print(f"{db.promotions.count_documents({})} chương trình ưu đãi, "
+          f"{db.reviews.count_documents({})} đánh giá sản phẩm.")
     low = db.products.count_documents(
         {"is_active": True, "$expr": {"$lte": ["$stock", "$min_stock"]}}
     )

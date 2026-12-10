@@ -88,9 +88,11 @@ Nhận diện sản phẩn bằng webcam
 Chạy lệnh sau để khởi tạo dữ liệu mẫu (chỉ cần chạy **một lần duy nhất** cho lần đầu tiên):
 
 ```powershell
-python seed_data.py
+python seed_data.py --force
 
 ```
+
+Lệnh này dùng cho **database phát triển** và sẽ thay thế danh mục, sản phẩm, đơn hàng, phiếu nhập, đánh giá và chương trình ưu đãi hiện có. Giữ nguyên hai thư mục `DACN123` và `TechStoreWeb` ngang cấp như trong repo: seed đọc dữ liệu sản phẩm từ `TechStoreWeb/tools` và dùng 110 ảnh đã có trong `DACN123/assets/images/catalog`. Sau khi chạy sẽ có 54 sản phẩm với ảnh, mô tả, thông số kỹ thuật, 3 chương trình ưu đãi và 162 đánh giá mẫu. Không cần chạy riêng các script mở rộng danh mục hay tải ảnh từ mạng.
 
 ### Bước 6 — Chạy ứng dụng
 

@@ -343,7 +343,7 @@
   {
     "sku": "WEB0079",
     "brand": "ASUS",
-    "description": "Zenbook Pro Dual Screen có thiết kế hai màn hình, thuận tiện bố trí công cụ sáng tạo và nội dung làm việc đồng thời. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: dòng máy: Zenbook Pro Dual Screen; thiết kế: Hai màn hình; loại thiết bị: Laptop.",
+    "description": "Zenbook Pro Dual Screen có thiết kế hai màn hình, thuận tiện bố trí công cụ sáng tạo và nội dung làm việc đồng thời.\n\nĐiểm đáng chú ý: dòng máy: Zenbook Pro Dual Screen; thiết kế: Hai màn hình; loại thiết bị: Laptop.",
     "specifications": "Dòng máy: Zenbook Pro Dual Screen\nThiết kế: Hai màn hình\nLoại thiết bị: Laptop\nMục đích: Đa nhiệm, sáng tạo nội dung\nCấu hình: CPU / RAM / SSD phụ thuộc mã máy; xác nhận trước khi mua",
     "warranty": "Xác nhận với cửa hàng",
     "specification_source": "https://dummyjson.com/products/79",
@@ -354,7 +354,7 @@
   {
     "sku": "WEB0080",
     "brand": "Huawei",
-    "description": "MateBook X Pro là laptop mỏng với màn hình cảm ứng độ phân giải cao, phù hợp người cần máy tính làm việc di động. Giá và tồn kho là dữ liệu minh họa cho đồ án.",
+    "description": "MateBook X Pro là laptop mỏng với màn hình cảm ứng độ phân giải cao, phù hợp người cần máy tính làm việc di động.",
     "specifications": "Dòng máy: MateBook X Pro\nMàn hình: Cảm ứng, độ phân giải cao\nKiểu máy: Laptop mỏng\nCấu hình: Phụ thuộc năm sản xuất và mã máy; xác nhận CPU / RAM / SSD",
     "warranty": "Xác nhận với cửa hàng",
     "specification_source": "https://dummyjson.com/products/80",
@@ -365,7 +365,7 @@
   {
     "sku": "WEB0081",
     "brand": "Lenovo",
-    "description": "Yoga 920 có thiết kế chuyển đổi giữa laptop và máy tính bảng để linh hoạt làm việc, xem nội dung hoặc thao tác cảm ứng. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: dòng máy: Yoga 920; thiết kế: Laptop 2 trong 1; bản lề: Xoay chuyển đổi chế độ.",
+    "description": "Yoga 920 có thiết kế chuyển đổi giữa laptop và máy tính bảng để linh hoạt làm việc, xem nội dung hoặc thao tác cảm ứng.\n\nĐiểm đáng chú ý: dòng máy: Yoga 920; thiết kế: Laptop 2 trong 1; bản lề: Xoay chuyển đổi chế độ.",
     "specifications": "Dòng máy: Yoga 920\nThiết kế: Laptop 2 trong 1\nBản lề: Xoay chuyển đổi chế độ\nChế độ dùng: Laptop / máy tính bảng\nCấu hình: CPU / RAM / SSD tùy phiên bản",
     "warranty": "Xác nhận với cửa hàng",
     "specification_source": "https://dummyjson.com/products/81",
@@ -376,7 +376,7 @@
   {
     "sku": "WEB0082",
     "brand": "Dell",
-    "description": "XPS 13 9300 có màn hình InfinityEdge viền mỏng trong thân máy nhỏ gọn, phù hợp mang theo để làm việc và giải trí. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: model: XPS 13 9300; màn hình: InfinityEdge; loại thiết bị: Laptop.",
+    "description": "XPS 13 9300 có màn hình InfinityEdge viền mỏng trong thân máy nhỏ gọn, phù hợp mang theo để làm việc và giải trí.\n\nĐiểm đáng chú ý: model: XPS 13 9300; màn hình: InfinityEdge; loại thiết bị: Laptop.",
     "specifications": "Model: XPS 13 9300\nMàn hình: InfinityEdge\nLoại thiết bị: Laptop\nCấu hình: CPU / RAM / SSD và cảm ứng tùy phiên bản\nLoại card đồ họa: Intel UHD G1\nDung lượng RAM: 8GB\nLoại RAM: 8GB LPDDR4X bus 3733MHz (Nâng cấp tối đa 8GB)\nỔ cứng: SSD 256GB M.2 1\nHệ điều hành khi ra mắt: Windows 10\nLoại CPU: Intel Core i5 1035G1, 4 nhân, 8 luồng\nKích thước màn hình: 13 inches\nĐộ phân giải màn hình: 1920 x 1200 pixels (FullHD+)\nPin: 51WHr\nCông nghệ màn hình: Độ phủ màu 100% sRGB Tần số quét 60 Hz\nCổng giao tiếp: 2x Type-C 1x Thunderbolt 1x Khe cắm thẻ nhớ MicroSD",
     "warranty": "Xác nhận với cửa hàng",
     "specification_source": "https://cellphones.com.vn/laptop-dell-xps-13-9300.html",
@@ -387,7 +387,7 @@
   {
     "sku": "WEB0099",
     "brand": "Amazon",
-    "description": "Echo Plus là loa thông minh có Alexa, dùng điều khiển bằng giọng nói và kết nối các thiết bị nhà thông minh tương thích. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: dòng loa: Echo Plus; trợ lý giọng nói: Alexa; chức năng: Phát âm thanh, điều khiển nhà thông minh.",
+    "description": "Echo Plus là loa thông minh có Alexa, dùng điều khiển bằng giọng nói và kết nối các thiết bị nhà thông minh tương thích.\n\nĐiểm đáng chú ý: dòng loa: Echo Plus; trợ lý giọng nói: Alexa; chức năng: Phát âm thanh, điều khiển nhà thông minh.",
     "specifications": "Dòng loa: Echo Plus\nTrợ lý giọng nói: Alexa\nChức năng: Phát âm thanh, điều khiển nhà thông minh\nLoại thiết bị: Loa thông minh\nLưu ý: Tính năng phụ thuộc dịch vụ và khu vực",
     "warranty": "Xác nhận với cửa hàng",
     "specification_source": "https://dummyjson.com/products/99",
@@ -398,8 +398,8 @@
   {
     "sku": "WEB0100",
     "brand": "Apple",
-    "description": "AirPods là tai nghe không dây hỗ trợ ghép đôi thuận tiện và Siri, phù hợp nghe nhạc và sử dụng khi di chuyển. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: dòng sản phẩm: AirPods; kiểu tai nghe: Không dây; trợ lý: Siri.",
-    "specifications": "Dòng sản phẩm: AirPods\nKiểu tai nghe: Không dây\nTrợ lý: Siri\nGhép đôi: Không dây với thiết bị tương thích\nThế hệ: Chưa chỉ định trong dữ liệu mẫu; cần xác nhận",
+    "description": "AirPods là tai nghe không dây hỗ trợ ghép đôi thuận tiện và Siri, phù hợp nghe nhạc và sử dụng khi di chuyển.\n\nĐiểm đáng chú ý: dòng sản phẩm: AirPods; kiểu tai nghe: Không dây; trợ lý: Siri.",
+    "specifications": "Dòng sản phẩm: AirPods\nKiểu tai nghe: Không dây\nTrợ lý: Siri\nGhép đôi: Không dây với thiết bị tương thích\nThế hệ: Liên hệ cửa hàng xác nhận phiên bản",
     "warranty": "Xác nhận với cửa hàng",
     "specification_source": "https://dummyjson.com/products/100",
     "content_updated_at": {
@@ -409,7 +409,7 @@
   {
     "sku": "WEB0101",
     "brand": "Apple",
-    "description": "AirPods Max kết hợp thiết kế chụp tai với chống ồn chủ động và cân bằng âm thanh thích ứng để nghe nhạc tập trung hơn. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: kiểu tai nghe: Chụp tai; màu sắc: Silver / bạc; chống ồn: Chủ động ANC.",
+    "description": "AirPods Max kết hợp thiết kế chụp tai với chống ồn chủ động và cân bằng âm thanh thích ứng để nghe nhạc tập trung hơn.\n\nĐiểm đáng chú ý: kiểu tai nghe: Chụp tai; màu sắc: Silver / bạc; chống ồn: Chủ động ANC.",
     "specifications": "Kiểu tai nghe: Chụp tai\nMàu sắc: Silver / bạc\nChống ồn: Chủ động ANC\nÂm thanh: Adaptive EQ\nCổng sạc: Tùy phiên bản Lightning / USB-C; xác nhận trước khi mua",
     "warranty": "Xác nhận với cửa hàng",
     "specification_source": "https://dummyjson.com/products/101",
@@ -420,8 +420,8 @@
   {
     "sku": "WEB0103",
     "brand": "Apple",
-    "description": "HomePod mini là loa thông minh nhỏ gọn dành cho hệ sinh thái Apple, phù hợp bổ sung âm thanh cho bàn làm việc hoặc phòng sinh hoạt. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: dòng sản phẩm: HomePod mini; loại thiết bị: Loa thông minh; màu trong dữ liệu: Cosmic Grey.",
-    "specifications": "Dòng sản phẩm: HomePod mini\nLoại thiết bị: Loa thông minh\nMàu trong dữ liệu: Cosmic Grey\nHệ sinh thái: Apple\nỨng dụng: Nghe nhạc và nhà thông minh tương thích\nChipset: Apple S5\nHãng sản xuất: Apple Chính hãng\nTính năng khác: - Điều khiển chạm cảm ứng - Tính năng Intercom - Điều khiển bằng Siri - Điều khiển hệ thống smarthome Apple HomeKit - Phát nhạc từ nhiều nền tảng như Pandora, Amazon Music và iHeartRadio - Âm thanh đa phòng với AirPlay 2",
+    "description": "HomePod mini là loa thông minh nhỏ gọn dành cho hệ sinh thái Apple, phù hợp bổ sung âm thanh cho bàn làm việc hoặc phòng sinh hoạt.\n\nĐiểm đáng chú ý: dòng sản phẩm: HomePod mini; loại thiết bị: Loa thông minh; màu trong dữ liệu: Cosmic Grey.",
+    "specifications": "Dòng sản phẩm: HomePod mini\nLoại thiết bị: Loa thông minh\nMàu sắc: Cosmic Grey\nHệ sinh thái: Apple\nỨng dụng: Nghe nhạc và nhà thông minh tương thích\nChipset: Apple S5\nHãng sản xuất: Apple Chính hãng\nTính năng khác: - Điều khiển chạm cảm ứng - Tính năng Intercom - Điều khiển bằng Siri - Điều khiển hệ thống smarthome Apple HomeKit - Phát nhạc từ nhiều nền tảng như Pandora, Amazon Music và iHeartRadio - Âm thanh đa phòng với AirPlay 2",
     "warranty": "Xác nhận với cửa hàng",
     "specification_source": "https://cellphones.com.vn/loa-bluetooth-apple-homepod-mini-27405.html",
     "content_updated_at": {
@@ -431,8 +431,8 @@
   {
     "sku": "WEB0104",
     "brand": "Apple",
-    "description": "Bộ sạc dành cho iPhone hỗ trợ nạp năng lượng hằng ngày. Cần chọn đúng cáp, cổng kết nối và công suất cho thiết bị. Giá và tồn kho là dữ liệu minh họa cho đồ án.",
-    "specifications": "Loại phụ kiện: Bộ sạc iPhone\nHãng: Apple\nThiết bị sử dụng: iPhone tương thích\nCông suất và cổng: Dữ liệu mẫu chưa chỉ định model; xác nhận khi mua",
+    "description": "Bộ sạc dành cho iPhone hỗ trợ nạp năng lượng hằng ngày. Cần chọn đúng cáp, cổng kết nối và công suất cho thiết bị.",
+    "specifications": "Loại phụ kiện: Bộ sạc iPhone\nHãng: Apple\nThiết bị sử dụng: iPhone tương thích\nCông suất và cổng: Liên hệ cửa hàng xác nhận model",
     "warranty": "Xác nhận với cửa hàng",
     "specification_source": "https://dummyjson.com/products/104",
     "content_updated_at": {
@@ -442,7 +442,7 @@
   {
     "sku": "WEB0105",
     "brand": "Apple",
-    "description": "MagSafe Battery Pack gắn từ tính vào iPhone tương thích để bổ sung năng lượng khi di chuyển, hạn chế phải cầm thêm dây sạc. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: dòng sản phẩm: MagSafe Battery Pack; loại phụ kiện: Pin sạc gắn từ tính; kết nối: MagSafe.",
+    "description": "MagSafe Battery Pack gắn từ tính vào iPhone tương thích để bổ sung năng lượng khi di chuyển, hạn chế phải cầm thêm dây sạc.\n\nĐiểm đáng chú ý: dòng sản phẩm: MagSafe Battery Pack; loại phụ kiện: Pin sạc gắn từ tính; kết nối: MagSafe.",
     "specifications": "Dòng sản phẩm: MagSafe Battery Pack\nLoại phụ kiện: Pin sạc gắn từ tính\nKết nối: MagSafe\nTương thích: iPhone hỗ trợ MagSafe\nCách sử dụng: Gắn vào mặt lưng thiết bị tương thích",
     "warranty": "Xác nhận với cửa hàng",
     "specification_source": "https://dummyjson.com/products/105",
@@ -453,7 +453,7 @@
   {
     "sku": "WEB0106",
     "brand": "Apple",
-    "description": "Apple Watch Series 4 hỗ trợ theo dõi nhịp tim và hoạt động thể chất, hiển thị thông tin trên màn hình Retina. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: dòng sản phẩm: Apple Watch Series 4; màu sắc: Gold / vàng; màn hình: Retina.",
+    "description": "Apple Watch Series 4 hỗ trợ theo dõi nhịp tim và hoạt động thể chất, hiển thị thông tin trên màn hình Retina.\n\nĐiểm đáng chú ý: dòng sản phẩm: Apple Watch Series 4; màu sắc: Gold / vàng; màn hình: Retina.",
     "specifications": "Dòng sản phẩm: Apple Watch Series 4\nMàu sắc: Gold / vàng\nMàn hình: Retina\nTheo dõi sức khỏe: Nhịp tim, hoạt động thể chất\nPhiên bản: Kích thước và GPS / Cellular cần xác nhận",
     "warranty": "Xác nhận với cửa hàng",
     "specification_source": "https://dummyjson.com/products/106",
@@ -464,7 +464,7 @@
   {
     "sku": "WEB0107",
     "brand": "Beats",
-    "description": "Beats Flex là tai nghe không dây có hai bên tai hút nam châm, thích hợp nghe nhạc trong sinh hoạt và khi di chuyển. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: kiểu tai nghe: Không dây dạng dây nối; thiết kế: Tai nghe nam châm; pin: Tối đa 12 giờ theo thông tin sản phẩm.",
+    "description": "Beats Flex là tai nghe không dây có hai bên tai hút nam châm, thích hợp nghe nhạc trong sinh hoạt và khi di chuyển.\n\nĐiểm đáng chú ý: kiểu tai nghe: Không dây dạng dây nối; thiết kế: Tai nghe nam châm; pin: Tối đa 12 giờ theo thông tin sản phẩm.",
     "specifications": "Kiểu tai nghe: Không dây dạng dây nối\nThiết kế: Tai nghe nam châm\nPin: Tối đa 12 giờ theo thông tin sản phẩm\nDòng sản phẩm: Beats Flex\nTính năng khác: - Micro tích hợp với tính năng giảm gió - Chia sẻ không dây - Tính năng Tự động phát/Tạm dừng\nChipset: Apple W1\nHãng sản xuất: Beats by Dr. Dre",
     "warranty": "Xác nhận với cửa hàng",
     "specification_source": "https://cellphones.com.vn/tai-nghe-bluetooth-beats-flex.html",
@@ -475,7 +475,7 @@
   {
     "sku": "WEB0108",
     "brand": "Apple",
-    "description": "Ốp silicone màu Plum bảo vệ iPhone 12 và hỗ trợ gắn phụ kiện MagSafe thuận tiện. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: tương thích: iPhone 12; chất liệu: Silicone; màu sắc: Plum.",
+    "description": "Ốp silicone màu Plum bảo vệ iPhone 12 và hỗ trợ gắn phụ kiện MagSafe thuận tiện.\n\nĐiểm đáng chú ý: tương thích: iPhone 12; chất liệu: Silicone; màu sắc: Plum.",
     "specifications": "Tương thích: iPhone 12\nChất liệu: Silicone\nMàu sắc: Plum\nKết nối phụ kiện: MagSafe\nLoại phụ kiện: Ốp bảo vệ",
     "warranty": "Xác nhận với cửa hàng",
     "specification_source": "https://dummyjson.com/products/108",
@@ -486,7 +486,7 @@
   {
     "sku": "WEB0123",
     "brand": "Apple",
-    "description": "iPhone 13 Pro chú trọng khả năng chụp ảnh, xử lý ứng dụng và chất lượng hiển thị cho nhu cầu sử dụng hằng ngày. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: dòng máy: iPhone 13 Pro; hệ điều hành: iOS; loại thiết bị: Điện thoại thông minh.",
+    "description": "iPhone 13 Pro chú trọng khả năng chụp ảnh, xử lý ứng dụng và chất lượng hiển thị cho nhu cầu sử dụng hằng ngày.\n\nĐiểm đáng chú ý: dòng máy: iPhone 13 Pro; hệ điều hành: iOS; loại thiết bị: Điện thoại thông minh.",
     "specifications": "Dòng máy: iPhone 13 Pro\nHệ điều hành: iOS\nLoại thiết bị: Điện thoại thông minh\nDung lượng: Tùy phiên bản; xác nhận khi mua\nHệ điều hành khi ra mắt: iOS15\nChipset: Apple A15 Bionic 6 nhân\nDung lượng RAM: 6 GB\nBộ nhớ trong: 128 GB\nLoại CPU: 3.22 GHz\nGPU: GPU 4 nhân\nKích thước màn hình: 6.1 inches\nCông nghệ màn hình: Super Retina XDR OLED\nĐộ phân giải màn hình: 1170 x 2532 pixels\nTính năng màn hình: Tần số quét 120Hz, 1200 nits, Super Retina XDR với ProMotion 6.1‑inch,  OLED, 460 pp, HDR display, True Tone, Wide color (P3), Haptic Touch\nCamera sau: Camera góc rộng: 12MP, ƒ/1.5 Camera góc siêu rộng: 12MP, ƒ/1.8 Camera tele : 12MP, /2.8\nCamera trước: 12MP, ƒ/2.2\nPin: 3,095mAh\nHỗ trợ mạng: 5G\nThẻ SIM: 2 SIM (nano‑SIM và eSIM)\nCông nghệ NFC: Có\nThời điểm ra mắt: 09/2021",
     "warranty": "Xác nhận với cửa hàng",
     "specification_source": "https://cellphones.com.vn/iphone-13-pro.html",
@@ -497,7 +497,7 @@
   {
     "sku": "WEB0124",
     "brand": "Apple",
-    "description": "iPhone X sử dụng màn hình OLED tràn cạnh và nhận diện khuôn mặt Face ID, phù hợp người dùng hệ sinh thái Apple. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: dòng máy: iPhone X; màn hình: OLED; bảo mật: Face ID.",
+    "description": "iPhone X sử dụng màn hình OLED tràn cạnh và nhận diện khuôn mặt Face ID, phù hợp người dùng hệ sinh thái Apple.\n\nĐiểm đáng chú ý: dòng máy: iPhone X; màn hình: OLED; bảo mật: Face ID.",
     "specifications": "Dòng máy: iPhone X\nMàn hình: OLED\nBảo mật: Face ID\nHệ điều hành: iOS\nDung lượng: Tùy phiên bản\nHệ điều hành khi ra mắt: 11\nChipset: Apple A11 Bionic APL1W72\nBộ nhớ trong: 64 GB\nLoại CPU: 2x 2.39 GHz Monsoon & 4x 2.39 GHz Mistral\nGPU: Apple GPU (3 lõi đồ họa)\nKích thước màn hình: 5.8 inches\nĐộ phân giải màn hình: 1125 x 2436 pixels\nCamera sau: 12 MP (f/1.8, 28mm) + 12 MP (f/2.4, 52mm), tự động lấy nét nhận diện theo giai đoạn, 2x zoom quang học, OIS, 4 LED flash (2 tone)\nCamera trước: 7 MP (f/2.2, 32mm), 1080p@30fps, 720p@240fps, nhận diện khuôn mặt, HDR\nPin: Li-ion 2716 mAh\nThẻ SIM: Nano-SIM\nCông nghệ màn hình: Cảm ứng điện dung OLED, 16 triệu màu\nCảm biến: Nhận diện khuôn mặt, gia tốc, la bàn, khoảng cách, con quay quy hồi, phong vũ biểu",
     "warranty": "Xác nhận với cửa hàng",
     "specification_source": "https://cellphones.com.vn/apple-iphone-x-64-gb-chinh-hang.html",
@@ -508,7 +508,7 @@
   {
     "sku": "WEB0125",
     "brand": "OPPO",
-    "description": "OPPO A57 hướng đến nhu cầu liên lạc, sử dụng ứng dụng và giải trí hằng ngày với thiết kế điện thoại dễ sử dụng. Giá và tồn kho là dữ liệu minh họa cho đồ án.",
+    "description": "OPPO A57 hướng đến nhu cầu liên lạc, sử dụng ứng dụng và giải trí hằng ngày với thiết kế điện thoại dễ sử dụng.",
     "specifications": "Dòng máy: A57\nHệ điều hành: Android / ColorOS\nLoại thiết bị: Điện thoại thông minh\nPhiên bản: Tên A57 có nhiều đời; năm máy, RAM và bộ nhớ cần xác nhận",
     "warranty": "Xác nhận với cửa hàng",
     "specification_source": "https://dummyjson.com/products/125",
@@ -519,7 +519,7 @@
   {
     "sku": "WEB0126",
     "brand": "OPPO",
-    "description": "OPPO F19 Pro Plus chú trọng tính năng chụp ảnh và hiệu năng sử dụng ứng dụng trong một thiết bị di động. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: dòng máy: F19 Pro Plus; hệ điều hành: Android / ColorOS; loại thiết bị: Điện thoại thông minh.",
+    "description": "OPPO F19 Pro Plus chú trọng tính năng chụp ảnh và hiệu năng sử dụng ứng dụng trong một thiết bị di động.\n\nĐiểm đáng chú ý: dòng máy: F19 Pro Plus; hệ điều hành: Android / ColorOS; loại thiết bị: Điện thoại thông minh.",
     "specifications": "Dòng máy: F19 Pro Plus\nHệ điều hành: Android / ColorOS\nLoại thiết bị: Điện thoại thông minh\nCấu hình: RAM và bộ nhớ tùy phiên bản\nCông nghệ NFC: Không",
     "warranty": "Xác nhận với cửa hàng",
     "specification_source": "https://cellphones.com.vn/oppo-f19-pro-plus.html",
@@ -530,7 +530,7 @@
   {
     "sku": "WEB0128",
     "brand": "realme",
-    "description": "realme C35 phục vụ các nhu cầu liên lạc, học tập và giải trí cơ bản với giao diện điện thoại dễ làm quen. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: dòng máy: C35; hệ điều hành: Android; loại thiết bị: Điện thoại thông minh.",
+    "description": "realme C35 phục vụ các nhu cầu liên lạc, học tập và giải trí cơ bản với giao diện điện thoại dễ làm quen.\n\nĐiểm đáng chú ý: dòng máy: C35; hệ điều hành: Android; loại thiết bị: Điện thoại thông minh.",
     "specifications": "Dòng máy: C35\nHệ điều hành: Android\nLoại thiết bị: Điện thoại thông minh\nCấu hình: RAM và bộ nhớ tùy phiên bản\nHệ điều hành khi ra mắt: Android 11\nChipset: Unisoc T616 8 nhân\nDung lượng RAM: 4 GB\nBộ nhớ trong: 64 GB\nLoại CPU: 2.0 GHz\nGPU: Mali-G57\nKích thước màn hình: 6.6 inches\nCông nghệ màn hình: IPS LCD\nĐộ phân giải màn hình: 1080 x 2408 pixels\nTính năng màn hình: Tần số quét 60 Hz, Kính cường lực Panda\nCamera sau: Chính 50 MP & Phụ 2 MP, 0.3 MP\nCamera trước: 8MP\nPin: 5000mAh\nHỗ trợ mạng: 4G\nThẻ SIM: 2 SIM (Nano-SIM)\nCông nghệ NFC: Không\nThời điểm ra mắt: 04/2022",
     "warranty": "Xác nhận với cửa hàng",
     "specification_source": "https://cellphones.com.vn/realme-c35.html",
@@ -541,7 +541,7 @@
   {
     "sku": "WEB0131",
     "brand": "Samsung",
-    "description": "Galaxy S7 kết hợp màn hình độ phân giải cao và camera trong thiết kế điện thoại nhỏ gọn cho các tác vụ hằng ngày. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: dòng máy: Galaxy S7; hệ điều hành: Android; loại thiết bị: Điện thoại thông minh.",
+    "description": "Galaxy S7 kết hợp màn hình độ phân giải cao và camera trong thiết kế điện thoại nhỏ gọn cho các tác vụ hằng ngày.\n\nĐiểm đáng chú ý: dòng máy: Galaxy S7; hệ điều hành: Android; loại thiết bị: Điện thoại thông minh.",
     "specifications": "Dòng máy: Galaxy S7\nHệ điều hành: Android\nLoại thiết bị: Điện thoại thông minh\nCấu hình: Chip và bộ nhớ tùy thị trường\nMàn hình: 5,1 inch Quad HD Super AMOLED\nCamera sau: 12 MP Dual Pixel, OIS, f/1.7\nCamera trước: 5 MP, f/1.7\nRAM: 4 GB\nPin: 3000 mAh",
     "warranty": "Xác nhận với cửa hàng",
     "specification_source": "https://news.samsung.com/us/samsung-introduces-galaxy-s7-galaxy-s7-edge-center-new-mobile-world/",
@@ -552,7 +552,7 @@
   {
     "sku": "WEB0132",
     "brand": "Samsung",
-    "description": "Galaxy S8 có màn hình Infinity Display, phù hợp xem nội dung, chụp ảnh và sử dụng các ứng dụng Android. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: dòng máy: Galaxy S8; màn hình: 5,8 inch Quad HD+ Super AMOLED; hệ điều hành: Android.",
+    "description": "Galaxy S8 có màn hình Infinity Display, phù hợp xem nội dung, chụp ảnh và sử dụng các ứng dụng Android.\n\nĐiểm đáng chú ý: dòng máy: Galaxy S8; màn hình: 5,8 inch Quad HD+ Super AMOLED; hệ điều hành: Android.",
     "specifications": "Dòng máy: Galaxy S8\nMàn hình: 5,8 inch Quad HD+ Super AMOLED\nHệ điều hành: Android\nCấu hình: Chip và bộ nhớ tùy thị trường\nPin: 3000 mAh\nSạc: Sạc nhanh thích ứng, sạc không dây\nCổng tai nghe: 3,5 mm\nRAM: 4 GB",
     "warranty": "Xác nhận với cửa hàng",
     "specification_source": "https://image-us.samsung.com/SamsungUS/HHPGALAXYS8S8UNLOCKEDDSHTJUN17TFinal61817.pdf",
@@ -563,7 +563,7 @@
   {
     "sku": "WEB0133",
     "brand": "Samsung",
-    "description": "Galaxy S10 sử dụng màn hình Dynamic AMOLED và hệ thống camera đa dụng để xem nội dung và ghi lại hình ảnh hằng ngày. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: dòng máy: Galaxy S10; màn hình: 6,1 inch Quad HD+ Dynamic AMOLED; hệ điều hành: Android.",
+    "description": "Galaxy S10 sử dụng màn hình Dynamic AMOLED và hệ thống camera đa dụng để xem nội dung và ghi lại hình ảnh hằng ngày.\n\nĐiểm đáng chú ý: dòng máy: Galaxy S10; màn hình: 6,1 inch Quad HD+ Dynamic AMOLED; hệ điều hành: Android.",
     "specifications": "Dòng máy: Galaxy S10\nMàn hình: 6,1 inch Quad HD+ Dynamic AMOLED\nHệ điều hành: Android\nCấu hình: Chip và bộ nhớ tùy thị trường\nĐộ phân giải: 3040 × 1440\nPin: 3400 mAh\nCamera sau: Góc rộng, góc siêu rộng, tele\nBảo mật: Vân tay siêu âm",
     "warranty": "Xác nhận với cửa hàng",
     "specification_source": "https://www.samsung.com/sg/support/mobile-devices/key-differences-between-the-galaxy-s10-phones/",
@@ -574,7 +574,7 @@
   {
     "sku": "WEB0159",
     "brand": "Apple",
-    "description": "iPad mini 2021 có thiết kế máy tính bảng gọn với màn hình Retina, thuận tiện đọc tài liệu, học tập và giải trí khi di chuyển. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: dòng máy: iPad mini 2021; màu sắc: Starlight; màn hình: Retina.",
+    "description": "iPad mini 2021 có thiết kế máy tính bảng gọn với màn hình Retina, thuận tiện đọc tài liệu, học tập và giải trí khi di chuyển.\n\nĐiểm đáng chú ý: dòng máy: iPad mini 2021; màu sắc: Starlight; màn hình: Retina.",
     "specifications": "Dòng máy: iPad mini 2021\nMàu sắc: Starlight\nMàn hình: Retina\nBộ xử lý: Apple A-series\nPhiên bản: Dung lượng và Wi-Fi / Cellular cần xác nhận\nHệ điều hành khi ra mắt: iPadOS 15\nChipset: Apple A15 Bionic 6 nhân\nDung lượng RAM: 4 GB\nBộ nhớ trong: 64 GB\nLoại CPU: 2.93 GHz\nGPU: Apple GPU 5 nhân\nKích thước màn hình: 8.3 inches\nCông nghệ màn hình: Mini LED\nĐộ phân giải màn hình: 2266 x 1488 pixels\nTính năng màn hình: Độ phủ màu: DCP-P3 Độ sáng 500 nits Công nghệ True Tone Lớp phủ màn hình chống lóa\nCamera sau: 12MP khẩu độ f/1.8\nCamera trước: 12MP góc rộng\nPin: 19.3 Wh (~ 5175 mAh)\nThời điểm ra mắt: 11/2021",
     "warranty": "Xác nhận với cửa hàng",
     "specification_source": "https://cellphones.com.vn/ipad-mini-6.html",
@@ -585,7 +585,7 @@
   {
     "sku": "WEB0160",
     "brand": "Samsung",
-    "description": "Galaxy Tab S8 Plus có màn hình AMOLED lớn và hỗ trợ S Pen, thích hợp ghi chú, học tập và giải trí. Giá và tồn kho là dữ liệu minh họa cho đồ án.\n\nĐiểm đáng chú ý: dòng máy: Galaxy Tab S8 Plus; màu sắc: Grey / xám; màn hình: AMOLED.",
+    "description": "Galaxy Tab S8 Plus có màn hình AMOLED lớn và hỗ trợ S Pen, thích hợp ghi chú, học tập và giải trí.\n\nĐiểm đáng chú ý: dòng máy: Galaxy Tab S8 Plus; màu sắc: Grey / xám; màn hình: AMOLED.",
     "specifications": "Dòng máy: Galaxy Tab S8 Plus\nMàu sắc: Grey / xám\nMàn hình: AMOLED\nBút cảm ứng: Hỗ trợ S Pen\nHệ điều hành: Android\nPhiên bản: Dung lượng và kết nối di động cần xác nhận\nKích thước màn hình: 12.4 inches\nCông nghệ màn hình: Super AMOLED\nCamera sau: 13MP + 6MP\nCamera trước: 12MP\nChipset: Snapdragon 8 Gen 1 8 nhân\nDung lượng RAM: 8 GB\nBộ nhớ trong: 128 GB\nPin: 10090 mAh\nThẻ SIM: Nano-SIM\nĐộ phân giải màn hình: 1752 x 2800 pixel\nTính năng màn hình: Tần số quét 120Hz\nLoại CPU: 1 nhân 2.99 GHz, 3 nhân 2.4 GHz & 4 nhân 1.7 GHz",
     "warranty": "Xác nhận với cửa hàng",
     "specification_source": "https://cellphones.com.vn/samsung-galaxy-tab-s8-plus.html",
